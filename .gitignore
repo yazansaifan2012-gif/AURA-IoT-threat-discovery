@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+models/
+models_v2/
+data/
+*.npz

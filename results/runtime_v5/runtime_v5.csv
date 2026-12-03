@@ -1,0 +1,5 @@
+dataset,seed,n_test,discovery,raw_discovery,k_clusters,w,fit_time_s,fit_rss_mb,fit_gpu_peak_mb,score_time_s,score_ms_per_row,rows_per_s,score_rss_mb,score_gpu_peak_mb,device,gpu,encoder_latent_s,reconstruction_s,cluster_distance_s,two_detectors_s,conformal_fusion_s
+TON-IoT,0,42209,lunar,knn_raw,2,"{""r"": 0.0, ""c"": 0.2, ""d"": 0.5, ""x"": 0.3}",84.47,1279.3,250.9,2.673,0.0633,15790.4,1281.9,102.8,cuda,NVIDIA RTX A5500,0.16,0.148,0.01,2.32,0.02
+Edge-IIoT,0,31560,hybrid_gmm_lof,knn_raw,12,"{""r"": 0.1, ""c"": 0.0, ""d"": 0.3, ""x"": 0.6}",47.47,1277.3,145.5,1.58,0.0501,19978.1,1279.0,81.8,cuda,NVIDIA RTX A5500,0.129,0.117,0.041,1.32,0.007
+CICIoT2023,0,15987,lof,lunar_raw,4,"{""r"": 0.0, ""c"": 0.0, ""d"": 0.3, ""x"": 0.7}",29.39,1184.1,51.5,0.321,0.0201,49757.5,1188.6,51.5,cuda,NVIDIA RTX A5500,0.074,0.06,0.008,0.205,0.005
+CICIDS2017,0,504151,hybrid_gmm_lof,lunar_raw,10,"{""r"": 0.0, ""c"": 0.0, ""d"": 0.7, ""x"": 0.3}",1621.66,1841.3,1016.7,75.955,0.1507,6637.5,1859.0,1016.7,cuda,NVIDIA RTX A5500,0.828,0.926,0.522,69.691,0.356

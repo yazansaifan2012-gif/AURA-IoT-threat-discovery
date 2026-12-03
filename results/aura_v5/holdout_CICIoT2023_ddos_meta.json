@@ -1,0 +1,27 @@
+{
+  "dataset": "CICIoT2023",
+  "family_column": "label",
+  "holdout_prefixes": [
+    "ddos"
+  ],
+  "held_out_families": {
+    "DDoS-ICMP_Flood": 12362,
+    "DDoS-UDP_Flood": 9390,
+    "DDoS-TCP_Flood": 7782,
+    "DDoS-PSHACK_Flood": 7068,
+    "DDoS-SYN_Flood": 6874,
+    "DDoS-RSTFINFlood": 6811,
+    "DDoS-SynonymousIP_Flood": 6233,
+    "DDoS-ICMP_Fragmentation": 765,
+    "DDoS-UDP_Fragmentation": 494,
+    "DDoS-ACK_Fragmentation": 492,
+    "DDoS-HTTP_Flood": 53,
+    "DDoS-SlowLoris": 37
+  },
+  "n_heldout": 58361,
+  "n_pool": 21574,
+  "n_ae_train": 1115,
+  "n_val": 4315,
+  "n_test": 4315,
+  "fusion_mode": "v2"
+}

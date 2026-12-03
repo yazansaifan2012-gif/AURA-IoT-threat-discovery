@@ -1,0 +1,18 @@
+{
+  "dataset": "CICIoT2023",
+  "family_column": "label",
+  "holdout_prefixes": [
+    "mirai"
+  ],
+  "held_out_families": {
+    "Mirai-greeth_flood": 1687,
+    "Mirai-udpplain": 1482,
+    "Mirai-greip_flood": 1278
+  },
+  "n_heldout": 4447,
+  "n_pool": 75488,
+  "n_ae_train": 1115,
+  "n_val": 15098,
+  "n_test": 15098,
+  "fusion_mode": "v2"
+}

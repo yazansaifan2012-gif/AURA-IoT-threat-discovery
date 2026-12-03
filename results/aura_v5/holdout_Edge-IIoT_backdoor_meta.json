@@ -1,0 +1,16 @@
+{
+  "dataset": "Edge-IIoT",
+  "family_column": "attack_type",
+  "holdout_prefixes": [
+    "backdoor"
+  ],
+  "held_out_families": {
+    "Backdoor": 10195
+  },
+  "n_heldout": 10195,
+  "n_pool": 147605,
+  "n_ae_train": 14581,
+  "n_val": 29521,
+  "n_test": 29521,
+  "fusion_mode": "v2"
+}

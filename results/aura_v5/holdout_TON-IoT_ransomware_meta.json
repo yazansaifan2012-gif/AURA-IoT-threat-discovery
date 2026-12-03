@@ -1,0 +1,16 @@
+{
+  "dataset": "TON-IoT",
+  "family_column": "type",
+  "holdout_prefixes": [
+    "ransomware"
+  ],
+  "held_out_families": {
+    "ransomware": 20000
+  },
+  "n_heldout": 20000,
+  "n_pool": 191043,
+  "n_ae_train": 30000,
+  "n_val": 38209,
+  "n_test": 38209,
+  "fusion_mode": "v2"
+}

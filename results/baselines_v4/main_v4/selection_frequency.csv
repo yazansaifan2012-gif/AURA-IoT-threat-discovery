@@ -1,0 +1,5 @@
+dataset,reconstruction_selected,cluster_selected,discovery_selected
+TON-IoT,0/10,0/10,10/10
+Edge-IIoT,8/10,2/10,10/10
+CICIoT2023,9/10,0/10,10/10
+CICIDS2017,8/10,0/10,10/10

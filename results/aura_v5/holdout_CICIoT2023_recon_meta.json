@@ -1,0 +1,18 @@
+{
+  "dataset": "CICIoT2023",
+  "family_column": "label",
+  "holdout_prefixes": [
+    "recon"
+  ],
+  "held_out_families": {
+    "Recon-HostDiscovery": 234,
+    "Recon-OSScan": 178,
+    "Recon-PortScan": 137
+  },
+  "n_heldout": 549,
+  "n_pool": 79386,
+  "n_ae_train": 1115,
+  "n_val": 15877,
+  "n_test": 15878,
+  "fusion_mode": "v2"
+}

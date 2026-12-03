@@ -1,0 +1,16 @@
+{
+  "dataset": "Edge-IIoT",
+  "family_column": "attack_type",
+  "holdout_prefixes": [
+    "ransomware"
+  ],
+  "held_out_families": {
+    "Ransomware": 10925
+  },
+  "n_heldout": 10925,
+  "n_pool": 146875,
+  "n_ae_train": 14581,
+  "n_val": 29375,
+  "n_test": 29375,
+  "fusion_mode": "v2"
+}
