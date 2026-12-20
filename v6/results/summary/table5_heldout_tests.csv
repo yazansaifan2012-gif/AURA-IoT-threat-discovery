@@ -1,0 +1,21 @@
+comparison,dataset,n_runs,mean_diff,runs_won,p_one_sided,p_holm
+AURA-Fisher C_pooled B > LUNAR C_pooled AB,TON-IoT,8,0.0697,7,0.01171875,0.046875
+AURA-Fisher C_pooled B > LUNAR C_pooled AB,Edge-IIoT,8,0.0003,6,0.23046875,0.4609375
+AURA-Fisher C_pooled B > LUNAR C_pooled AB,CICIoT2023,8,-0.0028,5,0.62890625,0.62890625
+AURA-Fisher C_pooled B > LUNAR C_pooled AB,CICIDS2017,8,0.016,7,0.01171875,0.046875
+AURA-Fisher C_pooled B > LUNAR C_pooled B,TON-IoT,8,0.0746,7,0.0078125,0.03125
+AURA-Fisher C_pooled B > LUNAR C_pooled B,Edge-IIoT,8,-0.0004,4,0.6796875,0.9453125
+AURA-Fisher C_pooled B > LUNAR C_pooled B,CICIoT2023,8,-0.0005,4,0.47265625,0.9453125
+AURA-Fisher C_pooled B > LUNAR C_pooled B,CICIDS2017,8,0.0162,7,0.01171875,0.03515625
+AURA-Fisher C_pooled B > KNN C_pooled AB,TON-IoT,8,0.007,3,0.47265625,0.640625
+AURA-Fisher C_pooled B > KNN C_pooled AB,Edge-IIoT,8,0.0003,5,0.3203125,0.640625
+AURA-Fisher C_pooled B > KNN C_pooled AB,CICIoT2023,8,0.3215,8,0.00390625,0.015625
+AURA-Fisher C_pooled B > KNN C_pooled AB,CICIDS2017,8,0.0415,8,0.00390625,0.015625
+AURA-Fisher C_pooled B > AE C_pooled AB,TON-IoT,8,0.3791,8,0.00390625,0.015625
+AURA-Fisher C_pooled B > AE C_pooled AB,Edge-IIoT,8,0.0004,5,0.2734375,0.2734375
+AURA-Fisher C_pooled B > AE C_pooled AB,CICIoT2023,8,0.1009,8,0.00390625,0.015625
+AURA-Fisher C_pooled B > AE C_pooled AB,CICIDS2017,8,0.0448,8,0.00390625,0.015625
+AURA-Stouffer C_pooled B > AURA-Fisher C_pooled B,TON-IoT,8,0.0525,6,0.015625,0.0625
+AURA-Stouffer C_pooled B > AURA-Fisher C_pooled B,Edge-IIoT,8,0.0001,3,0.21875,0.4375
+AURA-Stouffer C_pooled B > AURA-Fisher C_pooled B,CICIoT2023,8,-0.0007,3,0.76953125,0.76953125
+AURA-Stouffer C_pooled B > AURA-Fisher C_pooled B,CICIDS2017,8,0.0012,7,0.02734375,0.08203125

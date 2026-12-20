@@ -31,6 +31,19 @@ v6/results/summary/             summary tables and paired tests used in the pape
 v6/results/tables/              LaTeX tables written by the builders
 ```
 
+Which file holds which manuscript table. Two partition experiments exist and must not be
+mixed: exp9 (first replication, conservative p-values, split 42 plus the four new seeds) and
+exp13 (confirmatory comparison, smoothed p-values, held-out split seeds 101-404 only).
+
+| Manuscript | Source |
+|---|---|
+| Table 5 (held-out partitions, all detectors under the same rule) | `v6/results/summary/table5_heldout_partitions.csv`, tests in `table5_heldout_tests.csv`; built from `per_run/mondrian_confirm_per_run*.csv` (exp13) keeping `fit_scope == "train"` and `split_seed != 42` |
+| Supplementary Table S7 (first replication) | `v6/results/summary/partitions_C_macro_f1.csv`, `partitions_S_macro_f1.csv` (exp9) |
+| Every number and p-value quoted in the text | `v6/scripts/recompute_paper_numbers.py`, output `v6/results/paper_numbers_output.txt` |
+
+The exp13 per-run files also contain two TON-IoT runs with the earlier all-rows preprocessing
+(`fit_scope == "all"`), kept for reference only; no table uses them.
+
 Large intermediate score files (`*.npz`) and run logs are not included; every script
 regenerates them. `make_ciciot2023_sample.py` builds a documented CICIoT2023 sample from the
 official release; it was not used for the reported results, which use the 79,935-flow sample
