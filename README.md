@@ -101,7 +101,13 @@ label-free; this is what every reported experiment used). `--fit_scope train` fi
 medians, category mappings and scaler on the 60% training split only; the row partition
 is unchanged because the split depends only on the labels and the seed.
 
-## Reproducing the paper
+## Reproducing the v5 results
+
+These commands reproduce the v5 model and the release runs. Table numbers in the comments
+refer to the earlier v5 draft, not to the submitted manuscript; the submitted (IJIS) version
+is reproduced with the scripts in `v6/` (see the section above), whose table builders and
+`recompute_paper_numbers.py` follow the manuscript's own numbering. The v5 runs remain the
+source of the supplementary ablation, runtime and baseline tables.
 
 Run from this folder. Seeds are `0 … n_seeds-1`; the seed sets the autoencoder
 initialisation, the V_sel/V_cal split (`30000 + seed`), the conformal reference halves
@@ -162,7 +168,7 @@ python paper\build_runtime_table.py results\runtime_v5\runtime_v5.csv paper\tabl
 metrics at the AURA-S threshold and under AURA-C at α ∈ {0.05, 0.01}; `selection_per_seed.csv`
 records which detectors, orientations and weights each seed chose; `calibration_curve_per_seed.csv`
 holds the realised benign FPR at six nominal levels; `holdout_*_per_seed.csv` and
-`temporal_per_seed.csv` correspond to Tables 11 and 12. `paper/build_tables_v5.py`
+`temporal_per_seed.csv` hold the unseen-family and day-ordered runs. `paper/build_tables_v5.py`
 regenerates every table and `numbers.json` (every figure quoted in the text) from these files.
 
 ## Licence and citation
