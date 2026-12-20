@@ -1,0 +1,56 @@
+{
+ "dataset": "TON-IoT",
+ "split": "random",
+ "holdout": [
+  "backdoor"
+ ],
+ "report": {
+  "split": "random (exp2 hold-out protocol, seed 42)",
+  "dataset": "TON-IoT",
+  "family_column": "type",
+  "holdout_prefixes": [
+   "backdoor"
+  ],
+  "held_out_families": {
+   "backdoor": 20000
+  },
+  "n_heldout": 20000,
+  "n_pool": 191043,
+  "n_ae_train": 114625,
+  "n_val": 38209,
+  "n_test": 38209,
+  "fusion_mode": "v2",
+  "fit_scope": "all",
+  "n_train_benign_used": 30000,
+  "n_val_used": 38209,
+  "n_test_used": 38209
+ },
+ "sample_manifest": null,
+ "n_features": 38,
+ "categorical": [
+  "conn_state",
+  "dns_aa",
+  "dns_query",
+  "dns_ra",
+  "dns_rd",
+  "dns_rejected",
+  "http_method",
+  "http_orig_mime_types",
+  "http_resp_mime_types",
+  "http_trans_depth",
+  "http_uri",
+  "http_user_agent",
+  "http_version",
+  "proto",
+  "service",
+  "ssl_cipher",
+  "ssl_established",
+  "ssl_issuer",
+  "ssl_resumed",
+  "ssl_subject",
+  "ssl_version",
+  "weird_addl",
+  "weird_name",
+  "weird_notice"
+ ]
+}

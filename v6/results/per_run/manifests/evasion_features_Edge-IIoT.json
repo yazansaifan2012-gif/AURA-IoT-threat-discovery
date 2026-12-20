@@ -1,0 +1,21 @@
+{
+ "dataset": "Edge-IIoT",
+ "attacker": [
+  "http.content_length",
+  "tcp.len",
+  "udp.time_delta",
+  "mqtt.len",
+  "mqtt.proto_len",
+  "mqtt.topic_len",
+  "mbtcp.len"
+ ],
+ "n_all_numeric": 39,
+ "categorical": [
+  "dns.qry.name.len",
+  "http.request.method",
+  "http.request.version",
+  "mqtt.conack.flags",
+  "mqtt.protoname",
+  "mqtt.topic"
+ ]
+}

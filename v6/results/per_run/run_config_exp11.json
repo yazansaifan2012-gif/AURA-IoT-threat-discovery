@@ -1,0 +1,119 @@
+{
+ "datasets": {
+  "CICIDS2017": "/home/202510971/Yazan/AURA/data/CICI20"
+ },
+ "data_root": "/home/202510971/Yazan/AURA/data",
+ "out_root": "/home/202510971/Yazan/AURA/runs",
+ "temporal_path": null,
+ "seeds": "5-9",
+ "temporal_seeds": null,
+ "variants": "all",
+ "alphas": "0.05,0.01,0.10",
+ "main_rules": "fisher,stouffer",
+ "mondrian_min": 100,
+ "mondrian_fallback": "merged",
+ "aci_phis": "0.01,0.05",
+ "aci_gammas": "0.005",
+ "u_max_benign": 20000,
+ "u_tail_frac": 0.25,
+ "quick": false,
+ "max_rows": null,
+ "sample_frac": null,
+ "threads": 8,
+ "tag": "",
+ "no_global_seed": false,
+ "crosscheck": false,
+ "mode": "files",
+ "train_days": "monday,tuesday",
+ "cal_days": "wednesday",
+ "test_days": "thursday,friday",
+ "recal_days": "thursday",
+ "latent_dim": 16,
+ "ae_contamination": 0.0,
+ "fit_scope": "all",
+ "epochs": 60,
+ "batch_size": 256,
+ "k_clusters": null,
+ "discovery_components": null,
+ "discovery_reg_covar": 0.001,
+ "models_dir": "/home/202510971/Yazan/AURA/runs/models_v6_part3",
+ "results_dir": "/home/202510971/Yazan/AURA/runs/aura_v6",
+ "alpha_list": [
+  0.05,
+  0.01,
+  0.1
+ ],
+ "rule_list": [
+  "fisher",
+  "stouffer"
+ ],
+ "phi_list": [
+  0.01,
+  0.05
+ ],
+ "gamma_list": [
+  0.005
+ ],
+ "groups": [
+  "release",
+  "det",
+  "smooth",
+  "single",
+  "fuse",
+  "wo_r",
+  "U",
+  "mondrian",
+  "recal",
+  "aci"
+ ],
+ "seed_list": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "temporal_seed_list": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "train_days_list": [
+  "monday",
+  "tuesday"
+ ],
+ "cal_days_list": [
+  "wednesday"
+ ],
+ "test_days_list": [
+  "thursday",
+  "friday"
+ ],
+ "recal_days_list": [
+  "thursday"
+ ],
+ "reduced": false,
+ "std_groups": [
+  "det",
+  "smooth",
+  "single",
+  "fuse",
+  "wo_r",
+  "U",
+  "mondrian"
+ ],
+ "tmp_groups": [
+  "release",
+  "det",
+  "smooth",
+  "mondrian",
+  "recal",
+  "aci"
+ ],
+ "device": "cuda",
+ "torch": "2.5.1",
+ "numpy": "2.4.4",
+ "started": "2026-12-19 04:50:27"
+}

@@ -1,0 +1,7 @@
+,benign_fpr,macro_f1,macro_f1,recall,recall
+holdout,ddos_dos,ddos_dos,ddos_dos,ddos_dos,ddos_dos
+test,test,holdout,test,holdout,test
+variant,,,,,
+V2_best_single_S,0.1199,1.0,0.8642,1.0,0.899
+V2_conf_C05,0.047,0.6467,0.8344,0.9874,0.8295
+V2_conf_S,0.1083,0.95,0.8654,1.0,0.8958

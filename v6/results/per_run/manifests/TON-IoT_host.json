@@ -1,0 +1,80 @@
+{
+ "dataset": "TON-IoT",
+ "split": "host",
+ "holdout": null,
+ "report": {
+  "split": "host",
+  "seed": 42,
+  "n_hosts": 51,
+  "trials": 2000,
+  "hosts_per_split": [
+   24,
+   12,
+   15
+  ],
+  "rows_per_split": [
+   127272,
+   41958,
+   41813
+  ],
+  "row_share": [
+   0.6031,
+   0.1988,
+   0.1981
+  ],
+  "attacks_per_split": [
+   96330,
+   33716,
+   30997
+  ],
+  "benign_per_split": [
+   30942,
+   8242,
+   10816
+  ],
+  "largest_host_share": 0.292,
+  "constraints_met": true,
+  "dst_hosts_shared_train_test": 69,
+  "src_hosts_also_dst_in_other_split": 13,
+  "fit_scope": "train",
+  "n_features": 38,
+  "n_pool": 211043,
+  "n_heldout": 0,
+  "holdout_prefixes": [],
+  "n_train_benign": 30942,
+  "n_train_attack": 96330,
+  "n_val": 41958,
+  "n_test": 41813,
+  "n_train_benign_used": 30942,
+  "n_val_used": 41958,
+  "n_test_used": 41813
+ },
+ "sample_manifest": null,
+ "n_features": 38,
+ "categorical": [
+  "conn_state",
+  "dns_aa",
+  "dns_query",
+  "dns_ra",
+  "dns_rd",
+  "dns_rejected",
+  "http_method",
+  "http_orig_mime_types",
+  "http_resp_mime_types",
+  "http_trans_depth",
+  "http_uri",
+  "http_user_agent",
+  "http_version",
+  "proto",
+  "service",
+  "ssl_cipher",
+  "ssl_established",
+  "ssl_issuer",
+  "ssl_resumed",
+  "ssl_subject",
+  "ssl_version",
+  "weird_addl",
+  "weird_name",
+  "weird_notice"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "dataset": "TON-IoT",
+ "attacker": [
+  "duration",
+  "src_bytes",
+  "src_pkts",
+  "src_ip_bytes"
+ ],
+ "n_all_numeric": 14,
+ "categorical": [
+  "conn_state",
+  "dns_aa",
+  "dns_query",
+  "dns_ra",
+  "dns_rd",
+  "dns_rejected",
+  "http_method",
+  "http_orig_mime_types",
+  "http_resp_mime_types",
+  "http_trans_depth",
+  "http_uri",
+  "http_user_agent",
+  "http_version",
+  "proto",
+  "service",
+  "ssl_cipher",
+  "ssl_established",
+  "ssl_issuer",
+  "ssl_resumed",
+  "ssl_subject",
+  "ssl_version",
+  "weird_addl",
+  "weird_name",
+  "weird_notice"
+ ]
+}

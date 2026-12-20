@@ -1,0 +1,125 @@
+{
+ "command": "orientation",
+ "datasets": "TON-IoT,Edge-IIoT,CICIoT2023",
+ "data_root": "/home/202510971/Yazan/AURA/data",
+ "out_root": "/home/202510971/Yazan/AURA/runs",
+ "nf_root": "/home/202510971/Yazan/AURA/data/NF-v2",
+ "iot23_root": "/home/202510971/Yazan/AURA/data/IoT23",
+ "temporal_path": null,
+ "seeds": "0-4",
+ "alphas": "0.05,0.01",
+ "quick": false,
+ "max_rows": null,
+ "threads": 8,
+ "tag": "",
+ "no_global_seed": false,
+ "crosscheck": true,
+ "rates": "0,0.01,0.05,0.10",
+ "no_b_grid": false,
+ "holdouts": null,
+ "family_column": null,
+ "schemes": "release,equal,macro_f1,roc_auc",
+ "lams": "0,0.1,0.25,0.5,0.75",
+ "targets": "nn",
+ "feature_sets": "attacker,all",
+ "controllable_config": null,
+ "centroid_k": 8,
+ "nn_reference_cap": 50000,
+ "mode": "files",
+ "train_days": "monday,tuesday",
+ "cal_days": "wednesday",
+ "test_days": "thursday,friday",
+ "recal_days": "thursday",
+ "sample_frac": null,
+ "ts_12h_fix": 1,
+ "mlcve_schema": 1,
+ "splits": "random,host",
+ "baselines": null,
+ "extra_rows": 300000,
+ "extra_benign_cap": 150000,
+ "extra_min_family": 500,
+ "extra_sample_seed": 0,
+ "extra_fit_scope": "train",
+ "keep_dst_port": false,
+ "iot23_include": null,
+ "iot23_max_files": null,
+ "host_trials": 2000,
+ "latent_dim": 16,
+ "fit_scope": "all",
+ "epochs": 60,
+ "batch_size": 256,
+ "k_clusters": null,
+ "discovery_components": null,
+ "discovery_reg_covar": 0.001,
+ "models_dir": "/home/202510971/Yazan/AURA/runs/models_v6_part4",
+ "results_dir": "/home/202510971/Yazan/AURA/runs/aura_v6",
+ "deep_epochs": 60,
+ "max_train_lunar": 200000,
+ "max_train_deep": null,
+ "ecod_contamination": 0.1,
+ "dif_n_ensemble": 50,
+ "dif_n_estimators": 6,
+ "dagmm_epochs": 200,
+ "dagmm_batch_size": 1024,
+ "alpha_list": [
+  0.05,
+  0.01
+ ],
+ "seed_list": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "rate_list": [
+  0.0,
+  0.01,
+  0.05,
+  0.1
+ ],
+ "lam_list": [
+  0.0,
+  0.1,
+  0.25,
+  0.5,
+  0.75
+ ],
+ "target_list": [
+  "nn"
+ ],
+ "featset_list": [
+  "attacker",
+  "all"
+ ],
+ "split_list": [
+  "random",
+  "host"
+ ],
+ "ae_contamination": 0.0,
+ "dataset_list": [
+  "TON-IoT",
+  "Edge-IIoT",
+  "CICIoT2023"
+ ],
+ "baseline_list": [],
+ "train_days_list": [
+  "monday",
+  "tuesday"
+ ],
+ "cal_days_list": [
+  "wednesday"
+ ],
+ "test_days_list": [
+  "thursday",
+  "friday"
+ ],
+ "recal_days_list": [
+  "thursday"
+ ],
+ "reduced": false,
+ "device": "cuda",
+ "torch": "2.5.1",
+ "numpy": "2.4.4",
+ "started": "2026-12-19 12:32:28"
+}

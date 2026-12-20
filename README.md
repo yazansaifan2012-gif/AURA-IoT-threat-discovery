@@ -5,7 +5,42 @@ paper is produced by the scripts in this folder from the four public datasets be
 nothing is tuned on the test split, and the per-seed CSVs under `results/` are the
 exact run artefacts the tables were built from.
 
-## Layout
+## Version used by the journal submission (v6)
+
+The submitted manuscript (International Journal of Information Security) reports the v6
+experiments. Their code and results are in `v6/`; the v5 files below are kept because the
+v6 scripts import the v5 pipeline and because several supplementary tables (runtime,
+ablation under the validation threshold) report the v5 model.
+
+```
+v6/scripts/exp8_*.py            every detector under the same conformal rule; day-ordered baselines
+v6/scripts/exp9_*.py            five partitions with train-only preprocessing
+v6/scripts/exp10_*.py           sensitivity sweep; joint DDoS+DoS hold-out
+v6/scripts/exp11_*.py           smoothed p-values, merging rules, AURA-U, Mondrian and adaptive modes
+v6/scripts/exp12_*.py           contamination, evasion, orientation, J weights, alarms per day,
+                                NetFlow datasets, host-disjoint splits
+v6/scripts/exp13_mondrian_confirm.py  held-out partitions (101, 202, 303, 404): pooled and
+                                Mondrian conformal rules for AURA, LUNAR, kNN and AE
+v6/scripts/run_v6_part1-5.sh    the five server runs, in order (setup_server.sh first)
+v6/scripts/build_tables_v6_*.py table builders
+v6/scripts/recompute_paper_numbers.py  recomputes every number and test quoted in the
+                                paper from v6/results/per_run; its output is
+                                v6/results/paper_numbers_output.txt
+v6/results/per_run/             per-run CSVs (all methods, seeds and partitions)
+v6/results/summary/             summary tables and paired tests used in the paper
+v6/results/tables/              LaTeX tables written by the builders
+```
+
+Large intermediate score files (`*.npz`) and run logs are not included; every script
+regenerates them. `make_ciciot2023_sample.py` builds a documented CICIoT2023 sample from the
+official release; it was not used for the reported results, which use the 79,935-flow sample
+listed in `DATASET_FILES.md`.
+
+Runtime: `results/runtime_v5/runtime_v5.csv` gives `fit_time_s` (e.g. 1,621.66 s for AURA on
+CICIDS2017). The paper's end-to-end time (1,698 s) is the fit plus the scoring of the
+validation and test windows; both figures appear in Supplementary Table S12.
+
+## Layout (v5)
 
 ```
 src/                       pipeline modules (preprocessing, autoencoder, clustering, detectors,

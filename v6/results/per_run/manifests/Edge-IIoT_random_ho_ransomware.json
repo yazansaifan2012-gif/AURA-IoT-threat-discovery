@@ -1,0 +1,38 @@
+{
+ "dataset": "Edge-IIoT",
+ "split": "random",
+ "holdout": [
+  "ransomware"
+ ],
+ "report": {
+  "split": "random (exp2 hold-out protocol, seed 42)",
+  "dataset": "Edge-IIoT",
+  "family_column": "attack_type",
+  "holdout_prefixes": [
+   "ransomware"
+  ],
+  "held_out_families": {
+   "Ransomware": 10925
+  },
+  "n_heldout": 10925,
+  "n_pool": 146875,
+  "n_ae_train": 88125,
+  "n_val": 29375,
+  "n_test": 29375,
+  "fusion_mode": "v2",
+  "fit_scope": "all",
+  "n_train_benign_used": 14581,
+  "n_val_used": 29375,
+  "n_test_used": 29375
+ },
+ "sample_manifest": null,
+ "n_features": 45,
+ "categorical": [
+  "dns.qry.name.len",
+  "http.request.method",
+  "http.request.version",
+  "mqtt.conack.flags",
+  "mqtt.protoname",
+  "mqtt.topic"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "dataset": "CICIoT2023",
+ "split": "random",
+ "holdout": null,
+ "report": {
+  "split": "random (release run_preprocessing, seed 42)",
+  "fit_scope": "all",
+  "n_train_benign_used": 1115,
+  "n_val_used": 15987,
+  "n_test_used": 15987
+ },
+ "sample_manifest": null,
+ "n_features": 46,
+ "categorical": []
+}

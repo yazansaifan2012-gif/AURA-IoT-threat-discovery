@@ -1,0 +1,1395 @@
+====================================================================================================
+1. All detectors under the same conformal rule, alpha = 0.05 (split 42, 10 seeds)
+columns: TON-IoT, Edge-IIoT, CICIoT2023, CICIDS2017
+[macro_f1]
+AURA-C Stouffer smoothed (default)  0.741+-0.081  0.984+-0.002  0.891+-0.013  0.839+-0.017  mean 0.864
+AURA-CM Mondrian Stouffer           0.945+-0.049  0.985+-0.002  0.891+-0.013  0.840+-0.021  mean 0.915
+AURA-C v5 release (Fisher, clipped)  0.709+-0.051  0.984+-0.002  0.873+-0.059  0.837+-0.016  mean 0.851
+AURA-C Fisher smoothed              0.711         0.984         0.880         0.837         mean 0.853
+LUNAR ref B                         0.609+-0.018  0.985+-0.002  0.867+-0.035  0.820+-0.005  mean 0.820
+LUNAR ref AB                        0.608+-0.016  0.985+-0.002  0.897+-0.003  0.820+-0.005  mean 0.828
+KNN ref B                           0.679+-0.010  0.984+-0.002  0.538+-0.301      --        mean(3) 0.734
+KNN ref AB                          0.678+-0.010  0.984+-0.001  0.758+-0.124      --        mean(3) 0.807
+AE ref B                            0.282+-0.050  0.984+-0.001  0.641+-0.170  0.792+-0.002  mean 0.675
+AE ref AB                           0.280+-0.047  0.985+-0.001  0.799+-0.036  0.792+-0.002  mean 0.714
+IFOREST ref B                       0.386+-0.024  0.163+-0.028  0.261+-0.094  0.712+-0.015  mean 0.380
+IFOREST ref AB                      0.389+-0.020  0.163+-0.027  0.319+-0.036  0.712+-0.014  mean 0.396
+ECOD_JOINT ref B                    0.674+-0.001  0.300+-0.006  0.823+-0.011  0.671+-0.001  mean 0.617
+ECOD_JOINT ref AB                   0.674+-0.001  0.301+-0.006  0.830+-0.003  0.672+-0.000  mean 0.619
+[benign_fpr]
+AURA-C Stouffer smoothed (default)  0.044         0.052         0.069         0.050         mean 0.054
+AURA-CM Mondrian Stouffer           0.044         0.050         0.069         0.050         mean 0.053
+AURA-C v5 release (Fisher, clipped)  0.044         0.053         0.052         0.050         mean 0.050
+AURA-C Fisher smoothed              0.044         0.052         0.068         0.050         mean 0.054
+LUNAR ref B                         0.043         0.050         0.037         0.051         mean 0.045
+LUNAR ref AB                        0.043         0.050         0.055         0.051         mean 0.050
+KNN ref B                           0.042         0.052         0.042             --        mean(3) 0.045
+KNN ref AB                          0.042         0.053         0.058             --        mean(3) 0.051
+AE ref B                            0.050         0.053         0.037         0.050         mean 0.048
+AE ref AB                           0.049         0.050         0.061         0.050         mean 0.053
+IFOREST ref B                       0.048         0.049         0.048         0.050         mean 0.049
+IFOREST ref AB                      0.047         0.050         0.065         0.050         mean 0.053
+ECOD_JOINT ref B                    0.045         0.047         0.034         0.050         mean 0.044
+ECOD_JOINT ref AB                   0.045         0.050         0.039         0.050         mean 0.046
+[recall]
+AURA-C Stouffer smoothed (default)  0.704         1.000         0.990         0.720         mean 0.853
+AURA-CM Mondrian Stouffer           0.958         1.000         0.990         0.721         mean 0.917
+AURA-C v5 release (Fisher, clipped)  0.661         1.000         0.984         0.713         mean 0.840
+AURA-C Fisher smoothed              0.663         1.000         0.987         0.714         mean 0.841
+LUNAR ref B                         0.515         1.000         0.984         0.670         mean 0.793
+LUNAR ref AB                        0.514         1.000         0.990         0.671         mean 0.794
+KNN ref B                           0.618         1.000         0.670             --        mean(3) 0.763
+KNN ref AB                          0.615         1.000         0.944             --        mean(3) 0.853
+AE ref B                            0.098         1.000         0.835         0.601         mean 0.633
+AE ref AB                           0.095         1.000         0.972         0.601         mean 0.667
+IFOREST ref B                       0.214         0.034         0.312         0.422         mean 0.245
+IFOREST ref AB                      0.217         0.035         0.400         0.422         mean 0.269
+ECOD_JOINT ref B                    0.612         0.182         0.977         0.343         mean 0.528
+ECOD_JOINT ref AB                   0.612         0.184         0.978         0.343         mean 0.529
+[per-seed benign FPR range at alpha=0.05, default]
+   TON-IoT     min 0.038 max 0.050 mean 0.044
+   Edge-IIoT   min 0.042 max 0.063 mean 0.052
+   CICIoT2023  min 0.016 max 0.159 mean 0.069
+   CICIDS2017  min 0.049 max 0.051 mean 0.050
+[per-seed benign FPR range at alpha=0.05, Fisher smoothed]
+   TON-IoT     min 0.038 max 0.052 mean 0.044
+   Edge-IIoT   min 0.044 max 0.064 mean 0.052
+   CICIoT2023  min 0.024 max 0.132 mean 0.068
+   CICIDS2017  min 0.050 max 0.051 mean 0.050
+[per-seed benign FPR range at alpha=0.05, baselines ref B / AB]
+   LUNAR B: TON-IoT 0.036-0.050; Edge-IIoT 0.040-0.064; CICIoT2023 0.011-0.091; CICIDS2017 0.050-0.052
+   LUNAR AB: TON-IoT 0.040-0.048; Edge-IIoT 0.043-0.061; CICIoT2023 0.022-0.091; CICIDS2017 0.050-0.052
+   KNN B: TON-IoT 0.036-0.049; Edge-IIoT 0.042-0.062; CICIoT2023 0.013-0.083
+   KNN AB: TON-IoT 0.039-0.045; Edge-IIoT 0.049-0.055; CICIoT2023 0.040-0.118
+   AE B: TON-IoT 0.045-0.056; Edge-IIoT 0.048-0.059; CICIoT2023 0.011-0.081; CICIDS2017 0.050-0.051
+   AE AB: TON-IoT 0.043-0.054; Edge-IIoT 0.047-0.056; CICIoT2023 0.040-0.094; CICIDS2017 0.050-0.051
+   IFOREST B: TON-IoT 0.037-0.054; Edge-IIoT 0.045-0.056; CICIoT2023 0.011-0.086; CICIDS2017 0.050-0.051
+   IFOREST AB: TON-IoT 0.044-0.053; Edge-IIoT 0.047-0.057; CICIoT2023 0.046-0.094; CICIDS2017 0.050-0.051
+   ECOD_JOINT B: TON-IoT 0.039-0.051; Edge-IIoT 0.037-0.056; CICIoT2023 0.024-0.075; CICIDS2017 0.049-0.051
+   ECOD_JOINT AB: TON-IoT 0.043-0.049; Edge-IIoT 0.044-0.060; CICIoT2023 0.032-0.073; CICIDS2017 0.050-0.051
+tests: default AURA-C (Stouffer smoothed) better than ...
+-- AURA-C vs LUNAR ref B (greater)
+   TON-IoT     diff +0.1318  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0005  W/T/L 4/0/6  p 0.6523  Holm 0.6523
+   CICIoT2023  diff +0.0233  W/T/L 7/0/3  p 0.1162  Holm 0.2324
+   CICIDS2017  diff +0.0193  W/T/L 8/0/2  p 0.0098  Holm 0.0293
+-- AURA-C vs LUNAR ref AB (greater)
+   TON-IoT     diff +0.1328  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0004  W/T/L 5/0/5  p 0.7217  Holm 1.0000
+   CICIoT2023  diff -0.0069  W/T/L 3/0/7  p 0.9902  Holm 1.0000
+   CICIDS2017  diff +0.0193  W/T/L 8/0/2  p 0.0098  Holm 0.0293
+-- AURA-C vs KNN ref B (greater)
+   TON-IoT     diff +0.0614  W/T/L 6/0/4  p 0.0420  Holm 0.0840
+   Edge-IIoT   diff +0.0001  W/T/L 5/0/5  p 0.4609  Holm 0.4609
+   CICIoT2023  diff +0.3528  W/T/L 10/0/0  p 0.0010  Holm 0.0029
+   CICIDS2017  diff +nan  W/T/L 0/0/0  p nan  Holm nan
+-- AURA-C vs KNN ref AB (greater)
+   TON-IoT     diff +0.0632  W/T/L 7/0/3  p 0.0322  Holm 0.0645
+   Edge-IIoT   diff +0.0003  W/T/L 8/0/2  p 0.1611  Holm 0.1611
+   CICIoT2023  diff +0.1325  W/T/L 9/0/1  p 0.0020  Holm 0.0059
+   CICIDS2017  diff +nan  W/T/L 0/0/0  p nan  Holm nan
+-- AURA-C vs AE ref B (greater)
+   TON-IoT     diff +0.4586  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0005  W/T/L 6/0/4  p 0.2158  Holm 0.2158
+   CICIoT2023  diff +0.2500  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0468  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- AURA-C vs AE ref AB (greater)
+   TON-IoT     diff +0.4610  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0006  W/T/L 5/0/5  p 0.7842  Holm 0.7842
+   CICIoT2023  diff +0.0911  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0467  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- AURA-C vs IFOREST ref B (greater)
+   TON-IoT     diff +0.3544  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.8218  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.6298  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.1272  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- AURA-C vs IFOREST ref AB (greater)
+   TON-IoT     diff +0.3518  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.8208  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.5716  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.1272  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- AURA-C vs ECOD_JOINT ref B (greater)
+   TON-IoT     diff +0.0666  W/T/L 6/0/4  p 0.0420  Holm 0.0420
+   Edge-IIoT   diff +0.6842  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0677  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.1677  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- AURA-C vs ECOD_JOINT ref AB (greater)
+   TON-IoT     diff +0.0668  W/T/L 6/0/4  p 0.0420  Holm 0.0420
+   Edge-IIoT   diff +0.6829  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0607  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.1676  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- AURA-CM vs LUNAR ref B (greater)
+   TON-IoT     diff +0.3359  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0001  W/T/L 6/0/4  p 0.4609  Holm 0.4609
+   CICIoT2023  diff +0.0233  W/T/L 7/0/3  p 0.1162  Holm 0.2324
+   CICIDS2017  diff +0.0197  W/T/L 8/0/2  p 0.0098  Holm 0.0293
+-- AURA-CM vs LUNAR ref AB (greater)
+   TON-IoT     diff +0.3369  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0001  W/T/L 6/0/4  p 0.4229  Holm 0.8457
+   CICIoT2023  diff -0.0069  W/T/L 3/0/7  p 0.9902  Holm 0.9902
+   CICIDS2017  diff +0.0198  W/T/L 8/0/2  p 0.0098  Holm 0.0293
+-- AURA-CM vs AURA-C pooled Stouffer (greater)
+   TON-IoT     diff +0.2041  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0005  W/T/L 6/0/4  p 0.2461  Holm 0.7383
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0005  W/T/L 4/0/6  p 0.5771  Holm 1.0000
+-- AURA-CM vs AURA-C pooled Stouffer (two-sided) (two-sided)
+   TON-IoT     diff +0.2041  W/T/L 10/0/0  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff +0.0005  W/T/L 6/0/4  p 0.4922  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0005  W/T/L 4/0/6  p 0.9219  Holm 1.0000
+-- LUNAR ref AB better than AURA-C (greater)
+   TON-IoT     diff -0.1328  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   Edge-IIoT   diff +0.0004  W/T/L 5/0/5  p 0.3125  Holm 0.9375
+   CICIoT2023  diff +0.0069  W/T/L 7/0/3  p 0.0137  Holm 0.0547
+   CICIDS2017  diff -0.0193  W/T/L 2/0/8  p 0.9932  Holm 1.0000
+Mondrian categories (default model, alpha 0.05):
+   TON-IoT     n_categories 2.0-7.0 mean 3.7; frac_test_merged 0.009; cat_fpr_maxdev 0.146 (pooled 0.259)
+   Edge-IIoT   n_categories 2.0-4.0 mean 3.3; frac_test_merged 0.231; cat_fpr_maxdev 0.138 (pooled 0.203)
+   CICIoT2023  n_categories 1.0-1.0 mean 1.0; frac_test_merged 1.000; cat_fpr_maxdev 0.056 (pooled 0.056)
+   CICIDS2017  n_categories 6.0-12.0 mean 10.0; frac_test_merged 0.000; cat_fpr_maxdev 0.008 (pooled 0.355)
+====================================================================================================
+2. S rule (validation threshold)
+[macro_f1]
+AURA-S Stouffer smoothed (default)  0.965+-0.003  1.000+-0.000  0.897+-0.003  0.855+-0.020  mean 0.929
+AURA-S Fisher release               0.962+-0.002  1.000+-0.000  0.898+-0.004  0.855+-0.022  mean 0.929
+LUNAR S                             0.959+-0.002  1.000+-0.000  0.898+-0.001  0.841+-0.002  mean 0.925
+KNN S                               0.961+-0.000  1.000+-0.000  0.864+-0.000      --        mean(3) 0.941
+AE S                                0.723+-0.052  1.000+-0.000  0.874+-0.003  0.826+-0.007  mean 0.856
+IFOREST S                           0.766+-0.024  0.750+-0.003  0.835+-0.007  0.750+-0.011  mean 0.775
+ECOD_JOINT S                        0.678+-0.000  0.625+-0.000  0.845+-0.000  0.681+-0.000  mean 0.707
+[roc_auc]
+AURA-S Stouffer smoothed (default)  0.970         0.999         0.993         0.914         mean 0.969
+AURA-S Fisher release               0.966         1.000         0.994         0.911         mean 0.968
+LUNAR S                             0.962         1.000         0.992         0.900         mean 0.963
+KNN S                               0.960         0.999         0.965             --        mean(3) 0.975
+AE S                                0.708         1.000         0.984         0.875         mean 0.892
+IFOREST S                           0.754         0.702         0.894         0.823         mean 0.793
+ECOD_JOINT S                        0.721         0.632         0.992         0.802         mean 0.787
+[pr_auc]
+AURA-S Stouffer smoothed (default)  0.983         1.000         1.000         0.815         mean 0.949
+AURA-S Fisher release               0.984         1.000         1.000         0.787         mean 0.943
+LUNAR S                             0.982         1.000         1.000         0.796         mean 0.944
+KNN S                               0.974         0.999         0.997             --        mean(3) 0.990
+AE S                                0.859         1.000         1.000         0.731         mean 0.897
+IFOREST S                           0.877         0.896         0.995         0.536         mean 0.826
+ECOD_JOINT S                        0.914         0.903         1.000         0.435         mean 0.813
+[benign_fpr]
+AURA-S Stouffer smoothed (default)  0.100         0.001         0.063         0.018         mean 0.046
+AURA-S Fisher release               0.108         0.001         0.074         0.019         mean 0.050
+LUNAR S                             0.116         0.000         0.067         0.014         mean 0.049
+KNN S                               0.112         0.001         0.121             --        mean(3) 0.078
+AE S                                0.565         0.001         0.194         0.016         mean 0.194
+IFOREST S                           0.556         0.618         0.322         0.085         mean 0.395
+ECOD_JOINT S                        0.030         0.786         0.113         0.066         mean 0.249
+[recall]
+AURA-S Stouffer smoothed (default)  0.999         1.000         0.990         0.660         mean 0.912
+AURA-S Fisher release               0.999         1.000         0.991         0.661         mean 0.913
+LUNAR S                             0.999         1.000         0.991         0.609         mean 0.900
+KNN S                               0.999         1.000         0.988             --        mean(3) 0.996
+AE S                                0.957         1.000         0.992         0.580         mean 0.882
+IFOREST S                           0.999         1.000         0.992         0.584         mean 0.894
+ECOD_JOINT S                        0.611         0.981         0.985         0.390         mean 0.742
+-- AURA-S default vs LUNAR S (macro_f1) (greater)
+   TON-IoT     diff +0.0052  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0002  W/T/L 1/0/9  p 0.9980  Holm 1.0000
+   CICIoT2023  diff -0.0012  W/T/L 4/0/6  p 0.7842  Holm 1.0000
+   CICIDS2017  diff +0.0145  W/T/L 8/0/2  p 0.0322  Holm 0.0967
+-- AURA-S default vs LUNAR S (two-sided) (two-sided)
+   TON-IoT     diff +0.0052  W/T/L 10/0/0  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0002  W/T/L 1/0/9  p 0.0059  Holm 0.0176
+   CICIoT2023  diff -0.0012  W/T/L 4/0/6  p 0.4922  Holm 0.4922
+   CICIDS2017  diff +0.0145  W/T/L 8/0/2  p 0.0645  Holm 0.1289
+-- AURA-S default vs LUNAR S (roc_auc) (greater)
+   TON-IoT     diff +0.0080  W/T/L 8/0/2  p 0.0137  Holm 0.0410
+   Edge-IIoT   diff -0.0004  W/T/L 1/0/9  p 0.9980  Holm 0.9980
+   CICIoT2023  diff +0.0005  W/T/L 6/0/4  p 0.3125  Holm 0.6250
+   CICIDS2017  diff +0.0143  W/T/L 9/0/1  p 0.0029  Holm 0.0117
+-- AURA-S default vs AURA-C default (cost of bound) (greater)
+   TON-IoT     diff +0.2238  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0153  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0066  W/T/L 6/0/4  p 0.1162  Holm 0.1162
+   CICIDS2017  diff +0.0159  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+oracle macro-F1 of default:
+oracle                              0.965         1.000         0.900         0.855         mean 0.930
+[default model, macro_f1 / recall / fpr at C01, C05, C10]
+V3_smooth_stouffer_C10 macro_f1     0.938         0.969         0.890         0.803         mean 0.900
+V3_smooth_stouffer_C10 recall       0.970         1.000         0.992         0.772         mean 0.933
+V3_smooth_stouffer_C10 benign_fpr   0.096         0.100         0.136         0.101         mean 0.108
+V3_smooth_stouffer_C05 macro_f1     0.741         0.984         0.891         0.839         mean 0.864
+V3_smooth_stouffer_C05 recall       0.704         1.000         0.990         0.720         mean 0.853
+V3_smooth_stouffer_C05 benign_fpr   0.044         0.052         0.069         0.050         mean 0.054
+V3_smooth_stouffer_C01 macro_f1     0.479         0.997         0.491         0.847         mean 0.703
+V3_smooth_stouffer_C01 recall       0.337         1.000         0.663         0.611         mean 0.653
+V3_smooth_stouffer_C01 benign_fpr   0.009         0.010         0.008         0.010         mean 0.009
+[release Fisher clipped C01 / C10]
+V3_det_clipped_C01 macro_f1         0.435         0.997         0.023         0.847         mean 0.576
+V3_det_clipped_C01 recall           0.276         1.000         0.000         0.613         mean 0.472
+V3_det_clipped_C01 benign_fpr       0.009         0.009         0.000         0.010         mean 0.007
+V3_det_clipped_C10 macro_f1         0.920         0.968         0.895         0.801         mean 0.896
+V3_det_clipped_C10 recall           0.951         1.000         0.992         0.766         mean 0.927
+V3_det_clipped_C10 benign_fpr       0.094         0.103         0.119         0.101         mean 0.104
+V3_smooth_C01 macro_f1              0.360         0.997         0.449         0.841         mean 0.662
+V3_smooth_C01 recall                0.183         1.000         0.610         0.597         mean 0.598
+V3_smooth_C01 benign_fpr            0.009         0.009         0.009         0.010         mean 0.009
+CICIoT2023 at alpha 0.01: number of seeds with zero alarms (alarm_rate == 0)
+   V3_det_clipped_C01           zero-alarm seeds 10 / 10; n_unique_pT mean 80; n_test 15987
+   V3_smooth_C01                zero-alarm seeds 0 / 10; n_unique_pT mean 15987; n_test 15987
+   V3_smooth_stouffer_C01       zero-alarm seeds 0 / 10; n_unique_pT mean 15987; n_test 15987
+   V3_det_clipped_C05           zero-alarm seeds 0 / 10; n_unique_pT mean 80; n_test 15987
+   V3_smooth_stouffer_C05       zero-alarm seeds 0 / 10; n_unique_pT mean 15987; n_test 15987
+====================================================================================================
+3. Fusion rules under the bound (C05), tests: default (learned Stouffer, smoothed) better than rule
+[macro_f1 C05]
+default learned Stouffer            0.741         0.984         0.891         0.839         mean 0.864
+learned Fisher (smoothed)           0.711         0.984         0.880         0.837         mean 0.853
+learned Fisher release p            0.709         0.984         0.873         0.837         mean 0.851
+learned Cauchy                      0.691         0.984         0.864         0.835         mean 0.843
+weighted min (MCDE)                 0.693         0.984         0.853         0.832         mean 0.841
+min-p four (CoFIDS gen.)            0.621         0.984         0.793         0.820         mean 0.805
+min-p d,x (CoFIDS)                  0.671         0.984         0.868         0.831         mean 0.839
+equal Stouffer                      0.590         0.984         0.634         0.810         mean 0.755
+equal Fisher                        0.624         0.984         0.744         0.811         mean 0.791
+equal Cauchy                        0.668         0.984         0.841         0.818         mean 0.828
+w/o reconstruction (Stouffer)       0.731         0.985         0.882         0.839         mean 0.859
+best single evidence                0.665         0.984         0.814         0.835         mean 0.824
+[macro_f1 S]
+default learned Stouffer            0.965         1.000         0.897         0.855         mean 0.929
+learned Fisher (smoothed)           0.962         1.000         0.897         0.851         mean 0.928
+learned Fisher release p            0.962         1.000         0.898         0.855         mean 0.929
+learned Cauchy                      0.963         1.000         0.898         0.845         mean 0.926
+weighted min (MCDE)                 0.962         1.000         0.897         0.840         mean 0.924
+min-p four (CoFIDS gen.)            0.908         0.999         0.891         0.831         mean 0.907
+min-p d,x (CoFIDS)                  0.962         1.000         0.896         0.844         mean 0.925
+equal Stouffer                      0.925         1.000         0.880         0.826         mean 0.908
+equal Fisher                        0.928         1.000         0.885         0.827         mean 0.910
+equal Cauchy                        0.930         1.000         0.888         0.830         mean 0.912
+w/o reconstruction (Stouffer)       0.964         1.000         0.897         0.855         mean 0.929
+best single evidence                0.962         0.999         0.897         0.845         mean 0.926
+[macro_f1 C01]
+default learned Stouffer            0.479         0.997         0.491         0.847         mean 0.703
+learned Fisher (smoothed)           0.360         0.997         0.449         0.841         mean 0.662
+learned Fisher release p            0.435         0.997         0.023         0.847         mean 0.576
+learned Cauchy                      0.358         0.998         0.389         0.817         mean 0.640
+weighted min (MCDE)                 0.351         0.998         0.392         0.810         mean 0.638
+min-p four (CoFIDS gen.)            0.327         0.998         0.271         0.815         mean 0.603
+min-p d,x (CoFIDS)                  0.287         0.998         0.381         0.825         mean 0.622
+equal Stouffer                      0.394         0.997         0.180         0.824         mean 0.599
+equal Fisher                        0.328         0.997         0.137         0.824         mean 0.572
+equal Cauchy                        0.337         0.997         0.218         0.819         mean 0.593
+w/o reconstruction (Stouffer)       0.477         0.997         0.469         0.847         mean 0.698
+best single evidence                0.291         0.998         0.432         0.645         mean 0.592
+-- default vs learned Fisher (smoothed) (greater)
+   TON-IoT     diff +0.0298  W/T/L 7/2/1  p 0.0195  Holm 0.0781
+   Edge-IIoT   diff +0.0001  W/T/L 6/2/2  p 0.3711  Holm 0.7422
+   CICIoT2023  diff +0.0107  W/T/L 5/0/5  p 0.4609  Holm 0.7422
+   CICIDS2017  diff +0.0022  W/T/L 7/0/3  p 0.0420  Holm 0.1260
+-- default vs learned Fisher release p (greater)
+   TON-IoT     diff +0.0319  W/T/L 9/0/1  p 0.0137  Holm 0.0547
+   Edge-IIoT   diff +0.0004  W/T/L 7/0/3  p 0.1377  Holm 0.1602
+   CICIoT2023  diff +0.0173  W/T/L 7/0/3  p 0.0801  Holm 0.1602
+   CICIDS2017  diff +0.0025  W/T/L 8/0/2  p 0.0137  Holm 0.0547
+-- default vs learned Cauchy (greater)
+   TON-IoT     diff +0.0501  W/T/L 6/1/3  p 0.0371  Holm 0.1113
+   Edge-IIoT   diff +0.0001  W/T/L 3/2/5  p 0.5781  Holm 0.5781
+   CICIoT2023  diff +0.0268  W/T/L 5/0/5  p 0.1875  Holm 0.3750
+   CICIDS2017  diff +0.0046  W/T/L 8/0/2  p 0.0186  Holm 0.0742
+-- default vs weighted min (MCDE) (greater)
+   TON-IoT     diff +0.0477  W/T/L 6/1/3  p 0.0488  Holm 0.1465
+   Edge-IIoT   diff +0.0002  W/T/L 6/0/4  p 0.3477  Holm 0.3477
+   CICIoT2023  diff +0.0372  W/T/L 8/0/2  p 0.0527  Holm 0.1465
+   CICIDS2017  diff +0.0077  W/T/L 8/0/2  p 0.0186  Holm 0.0742
+-- default vs min-p four (CoFIDS gen.) (greater)
+   TON-IoT     diff +0.1198  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0004  W/T/L 7/0/3  p 0.1162  Holm 0.1162
+   CICIoT2023  diff +0.0978  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0189  W/T/L 9/0/1  p 0.0020  Holm 0.0039
+-- default vs min-p d,x (CoFIDS) (greater)
+   TON-IoT     diff +0.0694  W/T/L 6/0/4  p 0.0420  Holm 0.1260
+   Edge-IIoT   diff +0.0001  W/T/L 5/0/5  p 0.3848  Holm 0.6250
+   CICIoT2023  diff +0.0221  W/T/L 6/0/4  p 0.3125  Holm 0.6250
+   CICIDS2017  diff +0.0084  W/T/L 9/0/1  p 0.0137  Holm 0.0547
+-- default vs equal Stouffer (greater)
+   TON-IoT     diff +0.1503  W/T/L 7/0/3  p 0.0137  Holm 0.0273
+   Edge-IIoT   diff -0.0001  W/T/L 5/1/4  p 0.4551  Holm 0.4551
+   CICIoT2023  diff +0.2567  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0296  W/T/L 9/0/1  p 0.0020  Holm 0.0059
+-- default vs equal Fisher (greater)
+   TON-IoT     diff +0.1168  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0001  W/T/L 5/0/5  p 0.4609  Holm 0.4609
+   CICIoT2023  diff +0.1470  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0280  W/T/L 9/0/1  p 0.0020  Holm 0.0039
+-- default vs equal Cauchy (greater)
+   TON-IoT     diff +0.0730  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0001  W/T/L 5/0/5  p 0.5000  Holm 0.5000
+   CICIoT2023  diff +0.0497  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0212  W/T/L 9/0/1  p 0.0020  Holm 0.0039
+-- default vs w/o reconstruction (Stouffer) (greater)
+   TON-IoT     diff +0.0098  W/T/L 2/7/1  p 0.2500  Holm 1.0000
+   Edge-IIoT   diff -0.0004  W/T/L 3/3/4  p 0.7656  Holm 1.0000
+   CICIoT2023  diff +0.0086  W/T/L 1/9/0  p 0.5000  Holm 1.0000
+   CICIDS2017  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+-- default vs best single evidence (greater)
+   TON-IoT     diff +0.0760  W/T/L 8/1/1  p 0.0059  Holm 0.0234
+   Edge-IIoT   diff -0.0001  W/T/L 4/2/4  p 0.4219  Holm 0.4219
+   CICIoT2023  diff +0.0768  W/T/L 7/0/3  p 0.0137  Holm 0.0410
+   CICIDS2017  diff +0.0045  W/T/L 6/0/4  p 0.0967  Holm 0.1934
+-- default vs learned Fisher smoothed (two-sided) (two-sided)
+   TON-IoT     diff +0.0298  W/T/L 7/2/1  p 0.0391  Holm 0.1562
+   Edge-IIoT   diff +0.0001  W/T/L 6/2/2  p 0.7422  Holm 1.0000
+   CICIoT2023  diff +0.0107  W/T/L 5/0/5  p 0.9219  Holm 1.0000
+   CICIDS2017  diff +0.0022  W/T/L 7/0/3  p 0.0840  Holm 0.2520
+-- default vs w/o r (two-sided) (two-sided)
+   TON-IoT     diff +0.0098  W/T/L 2/7/1  p 0.5000  Holm 1.0000
+   Edge-IIoT   diff -0.0004  W/T/L 3/3/4  p 0.5781  Holm 1.0000
+   CICIoT2023  diff +0.0086  W/T/L 1/9/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+-- default S vs learned Fisher S (two-sided) (two-sided)
+   TON-IoT     diff +0.0025  W/T/L 6/3/1  p 0.0469  Holm 0.1406
+   Edge-IIoT   diff +0.0000  W/T/L 3/7/0  p 0.2500  Holm 0.5000
+   CICIoT2023  diff +0.0001  W/T/L 5/0/5  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0037  W/T/L 9/0/1  p 0.0098  Holm 0.0391
+-- default S vs w/o r S (two-sided) (two-sided)
+   TON-IoT     diff +0.0005  W/T/L 2/7/1  p 0.7500  Holm 1.0000
+   Edge-IIoT   diff -0.0000  W/T/L 2/4/4  p 0.8438  Holm 1.0000
+   CICIoT2023  diff +0.0001  W/T/L 1/9/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+reverse direction: rule better than default (two-sided), any Holm <= 0.05?
+-- learned Fisher (smoothed) vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0298  W/T/L 1/2/7  p 0.0391  Holm 0.1562
+   Edge-IIoT   diff -0.0001  W/T/L 2/2/6  p 0.7422  Holm 1.0000
+   CICIoT2023  diff -0.0107  W/T/L 5/0/5  p 0.9219  Holm 1.0000
+   CICIDS2017  diff -0.0022  W/T/L 3/0/7  p 0.0840  Holm 0.2520
+-- learned Fisher release p vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0319  W/T/L 1/0/9  p 0.0273  Holm 0.1094
+   Edge-IIoT   diff -0.0004  W/T/L 3/0/7  p 0.2754  Holm 0.3203
+   CICIoT2023  diff -0.0173  W/T/L 3/0/7  p 0.1602  Holm 0.3203
+   CICIDS2017  diff -0.0025  W/T/L 2/0/8  p 0.0273  Holm 0.1094
+-- learned Cauchy vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0501  W/T/L 3/1/6  p 0.0742  Holm 0.2227
+   Edge-IIoT   diff -0.0001  W/T/L 5/2/3  p 0.9453  Holm 0.9453
+   CICIoT2023  diff -0.0268  W/T/L 5/0/5  p 0.3750  Holm 0.7500
+   CICIDS2017  diff -0.0046  W/T/L 2/0/8  p 0.0371  Holm 0.1484
+-- weighted min (MCDE) vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0477  W/T/L 3/1/6  p 0.0977  Holm 0.2930
+   Edge-IIoT   diff -0.0002  W/T/L 4/0/6  p 0.6953  Holm 0.6953
+   CICIoT2023  diff -0.0372  W/T/L 2/0/8  p 0.1055  Holm 0.2930
+   CICIDS2017  diff -0.0077  W/T/L 2/0/8  p 0.0371  Holm 0.1484
+-- min-p four (CoFIDS gen.) vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.1198  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0004  W/T/L 3/0/7  p 0.2324  Holm 0.2324
+   CICIoT2023  diff -0.0978  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIDS2017  diff -0.0189  W/T/L 1/0/9  p 0.0039  Holm 0.0078
+-- min-p d,x (CoFIDS) vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0694  W/T/L 4/0/6  p 0.0840  Holm 0.2520
+   Edge-IIoT   diff -0.0001  W/T/L 5/0/5  p 0.7695  Holm 1.0000
+   CICIoT2023  diff -0.0221  W/T/L 4/0/6  p 0.6250  Holm 1.0000
+   CICIDS2017  diff -0.0084  W/T/L 1/0/9  p 0.0273  Holm 0.1094
+-- equal Stouffer vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.1503  W/T/L 3/0/7  p 0.0273  Holm 0.0547
+   Edge-IIoT   diff +0.0001  W/T/L 4/1/5  p 0.9102  Holm 0.9102
+   CICIoT2023  diff -0.2567  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIDS2017  diff -0.0296  W/T/L 1/0/9  p 0.0039  Holm 0.0117
+-- equal Fisher vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.1168  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0001  W/T/L 5/0/5  p 0.9219  Holm 0.9219
+   CICIoT2023  diff -0.1470  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIDS2017  diff -0.0280  W/T/L 1/0/9  p 0.0039  Holm 0.0078
+-- equal Cauchy vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0730  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0001  W/T/L 5/0/5  p 1.0000  Holm 1.0000
+   CICIoT2023  diff -0.0497  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIDS2017  diff -0.0212  W/T/L 1/0/9  p 0.0039  Holm 0.0078
+-- w/o reconstruction (Stouffer) vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0098  W/T/L 1/7/2  p 0.5000  Holm 1.0000
+   Edge-IIoT   diff +0.0004  W/T/L 4/3/3  p 0.5781  Holm 1.0000
+   CICIoT2023  diff -0.0086  W/T/L 0/9/1  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+-- best single evidence vs default (two-sided) (two-sided)
+   TON-IoT     diff -0.0760  W/T/L 1/1/8  p 0.0117  Holm 0.0469
+   Edge-IIoT   diff +0.0001  W/T/L 4/2/4  p 0.8438  Holm 0.8438
+   CICIoT2023  diff -0.0768  W/T/L 3/0/7  p 0.0273  Holm 0.0820
+   CICIDS2017  diff -0.0045  W/T/L 4/0/6  p 0.1934  Holm 0.3867
+sd sqrt(a(1-a)/(m+2)) for m=2500: 0.0044
+weights of default (mean w_r/w_c/w_d/w_x) and zero-w_r count:
+   TON-IoT     0.05/0.13/0.49/0.33  w_r==0 in 7/10  latent {'knn': 9, 'lunar': 1} raw {'knn_raw': 9, 'lunar_raw': 1} K [np.int64(2), np.int64(3), np.int64(4), np.int64(12)]
+   Edge-IIoT   0.27/0.00/0.70/0.03  w_r==0 in 3/10  latent {'hybrid_gmm_lof': 6, 'hybrid_gmm_knn': 4} raw {'knn_raw': 10} K [np.int64(2), np.int64(4), np.int64(6), np.int64(8), np.int64(10), np.int64(12)]
+   CICIoT2023  0.01/0.00/0.30/0.69  w_r==0 in 9/10  latent {'hybrid_gmm_lof': 6, 'lof': 4} raw {'lunar_raw': 10} K [np.int64(2), np.int64(3), np.int64(12)]
+   CICIDS2017  0.00/0.04/0.62/0.34  w_r==0 in 10/10  latent {'hybrid_gmm_lof': 8, 'lunar': 2} raw {'lunar_raw': 10} K [np.int64(6), np.int64(8), np.int64(10), np.int64(12)]
+====================================================================================================
+4. AURA-U (selection without attack labels), Stouffer and Fisher
+AURA-S                              0.965         1.000         0.897         0.855         mean 0.929
+AURA-U S stouffer                   0.959         1.000         0.877         0.830         mean 0.916
+AURA-U S fisher                     0.959         1.000         0.895         0.830         mean 0.921
+AURA-C                              0.741         0.984         0.891         0.839         mean 0.864
+AURA-U C05 stouffer                 0.670         0.984         0.619         0.808         mean 0.770
+AURA-C fisher                       0.711         0.984         0.880         0.837         mean 0.853
+AURA-U C05 fisher                   0.670         0.984         0.790         0.809         mean 0.813
+AURA-U stouffer FPR C05             0.043         0.052         0.059         0.050         mean 0.051
+-- AURA (Stouffer) vs AURA-U Stouffer, C05 (two-sided) (two-sided)
+   TON-IoT     diff +0.0709  W/T/L 6/0/4  p 0.0840  Holm 0.1680
+   Edge-IIoT   diff +0.0002  W/T/L 7/0/3  p 0.6250  Holm 0.6250
+   CICIoT2023  diff +0.2716  W/T/L 9/0/1  p 0.0039  Holm 0.0156
+   CICIDS2017  diff +0.0317  W/T/L 9/0/1  p 0.0039  Holm 0.0156
+-- AURA (Stouffer) vs AURA-U Stouffer, S (two-sided) (two-sided)
+   TON-IoT     diff +0.0052  W/T/L 9/0/1  p 0.0039  Holm 0.0156
+   Edge-IIoT   diff -0.0001  W/T/L 1/0/9  p 0.0039  Holm 0.0156
+   CICIoT2023  diff +0.0205  W/T/L 8/0/2  p 0.0488  Holm 0.0488
+   CICIDS2017  diff +0.0254  W/T/L 9/0/1  p 0.0059  Holm 0.0156
+-- AURA-U Stouffer C05 vs LUNAR ref B (greater)
+   TON-IoT     diff +0.0608  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0007  W/T/L 3/0/7  p 0.8623  Holm 1.0000
+   CICIoT2023  diff -0.2484  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   CICIDS2017  diff -0.0124  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   TON-IoT     same_selection_as_labelled 1.0/10; K [np.int64(8), np.int64(10), np.int64(12)]
+   Edge-IIoT   same_selection_as_labelled 0.0/10; K [np.int64(2), np.int64(3), np.int64(4)]
+   CICIoT2023  same_selection_as_labelled 0.0/10; K [np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(12)]
+   CICIDS2017  same_selection_as_labelled 0.0/10; K [np.int64(5), np.int64(8), np.int64(10), np.int64(12)]
+====================================================================================================
+5. Partitions (train-only preprocessing; split seeds 42,101,202,303,404 x seeds 0,1)
+split seeds per dataset: {'CICIDS2017': array([ 42, 101, 202, 303, 404]), 'CICIoT2023': array([ 42, 101, 202, 303, 404]), 'Edge-IIoT': array([ 42, 101, 202, 303, 404]), 'TON-IoT': array([ 42, 101, 202, 303, 404])}
+[S macro_f1]
+AURA Stouffer (release p)           0.964+-0.005  1.000+-0.000  0.894+-0.008  0.859+-0.020  mean 0.929
+AURA Fisher (release p)             0.962+-0.002  1.000+-0.000  0.897+-0.006  0.855+-0.020  mean 0.928
+AURA w/o r (Fisher)                 0.962         0.999         0.897         0.855         mean 0.928
+AURA best single                    0.962         0.999         0.895         0.845         mean 0.925
+LUNAR                               0.958+-0.003  1.000+-0.000  0.894+-0.006  0.842+-0.002  mean 0.923
+IFOREST                             0.772         0.751         0.833         0.757         mean 0.778
+AE                                  0.744         0.999         0.869         0.826         mean 0.860
+ECOD                                0.678         0.620         0.836         0.681         mean 0.704
+DEEPSVDD                            0.749         1.000         0.865         0.814         mean 0.857
+HSTREES                             0.653         0.873         0.829         0.734         mean 0.772
+DAGMM                               0.744         0.999         0.746             --        mean(3) 0.830
+DIF                                 0.763         0.649         0.812             --        mean(3) 0.741
+LUNAR tuned                         0.959         1.000         0.893         0.842         mean 0.923
+IFOREST tuned                       0.784         0.755         0.834         0.763         mean 0.784
+GBDT                                0.997         1.000         0.929         0.998         mean 0.981
+[S benign_fpr]
+AURA Stouffer                       0.102         0.001         0.097         0.023         mean 0.056
+LUNAR                               0.119         0.000         0.081         0.015         mean 0.054
+[C05 macro_f1]
+AURA Stouffer (release p)           0.753+-0.100  0.985+-0.002  0.873+-0.053  0.840+-0.014  mean 0.863
+AURA Fisher (release p)             0.696+-0.077  0.985+-0.002  0.873+-0.053  0.837+-0.013  mean 0.848
+AURA w/o r (Fisher)                 0.696         0.985         0.873         0.838         mean 0.848
+AURA best single                    0.644         0.986         0.632         0.836         mean 0.775
+LUNAR                               0.611+-0.018  0.985+-0.001  0.894+-0.005  0.822+-0.004  mean 0.828
+IFOREST                             0.378         0.163         0.294         0.708         mean 0.386
+AE                                  0.296         0.985         0.787         0.793         mean 0.715
+ECOD                                0.673         0.297         0.826         0.672         mean 0.617
+DEEPSVDD                            0.208         0.986         0.467         0.807         mean 0.617
+HSTREES                             0.226         0.329         0.459         0.724         mean 0.434
+DAGMM                               0.351         0.985         0.718             --        mean(3) 0.685
+DIF                                 0.623         0.647         0.804             --        mean(3) 0.691
+LUNAR tuned                         0.627         0.985         0.893         0.823         mean 0.832
+IFOREST tuned                       0.378         0.166         0.300         0.731         mean 0.394
+[C05 benign_fpr]
+AURA Stouffer                       0.049         0.050         0.042         0.050         mean 0.048
+LUNAR                               0.049         0.049         0.046         0.050         mean 0.048
+[C01 macro_f1]
+AURA Stouffer (release p)           0.555+-0.171  0.997+-0.001  0.023+-0.000  0.849+-0.022  mean 0.606
+AURA Fisher (release p)             0.404+-0.191  0.997+-0.001  0.023+-0.000  0.841+-0.024  mean 0.566
+AURA w/o r (Fisher)                 0.404         0.997         0.023         0.842         mean 0.567
+AURA best single                    0.242         0.997         0.023         0.569         mean 0.458
+LUNAR                               0.448+-0.160  0.997+-0.000  0.427+-0.090  0.839+-0.002  mean 0.678
+IFOREST                             0.191         0.133         0.033         0.624         mean 0.246
+AE                                  0.192         0.997         0.380         0.822         mean 0.598
+ECOD                                0.462         0.257         0.765         0.520         mean 0.501
+DEEPSVDD                            0.204         0.997         0.094         0.781         mean 0.519
+HSTREES                             0.191         0.135         0.112         0.714         mean 0.288
+DAGMM                               0.191         0.997         0.644             --        mean(3) 0.611
+DIF                                 0.597         0.647         0.785             --        mean(3) 0.677
+LUNAR tuned                         0.537         0.997         0.427         0.839         mean 0.700
+IFOREST tuned                       0.191         0.134         0.035         0.643         mean 0.251
+[C01 benign_fpr]
+AURA Stouffer                       0.009         0.010         0.000         0.010         mean 0.007
+LUNAR                               0.009         0.009         0.003         0.010         mean 0.008
+variants available: AE_C01, AE_C05, AE_S, AE_Sclip, DAGMM_C01, DAGMM_C05, DAGMM_S, DAGMM_Sclip, DEEPSVDD_C01, DEEPSVDD_C05, DEEPSVDD_S, DEEPSVDD_Sclip, DIF_C01, DIF_C05, DIF_S, DIF_Sclip, ECOD_C01, ECOD_C05, ECOD_S, ECOD_Sclip, GBDT_S, GBDT_Sclip, HSTREES_C01, HSTREES_C05, HSTREES_S, HSTREES_Sclip, IFOREST_C01, IFOREST_C05, IFOREST_S, IFOREST_Sclip, LUNAR_C01, LUNAR_C05, LUNAR_S, LUNAR_Sclip, V0_B3, V1_best_single, V1_comp, V1_equal, V1_wo_c, V1_wo_d, V1_wo_r, V1_wo_x, V2_best_single_C01, V2_best_single_C05, V2_best_single_S, V2_conf_C01, V2_conf_C05, V2_conf_S, V2_equal_C01, V2_equal_C05, V2_equal_S, V2_latent_only_C01, V2_latent_only_C05, V2_latent_only_S, V2_stouffer_C01, V2_stouffer_C05, V2_stouffer_S, V2_stouffer_equal_C01, V2_stouffer_equal_C05, V2_stouffer_equal_S, V2_wo_c_C01, V2_wo_c_C05, V2_wo_c_S, V2_wo_d_C01, V2_wo_d_C05, V2_wo_d_S, V2_wo_r_C01, V2_wo_r_C05, V2_wo_r_S, V2_wo_x_C01, V2_wo_x_C05, V2_wo_x_S
+-- partitions: AURA Stouffer S vs LUNAR S (runs as units) (greater)
+   TON-IoT     diff +0.0057  W/T/L 9/0/1  p 0.0029  Holm 0.0117
+   Edge-IIoT   diff -0.0003  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   CICIoT2023  diff +0.0005  W/T/L 6/0/4  p 0.3848  Holm 0.7695
+   CICIDS2017  diff +0.0174  W/T/L 8/0/2  p 0.0137  Holm 0.0410
+-- partitions: AURA Stouffer C05 vs LUNAR C05 (greater)
+   TON-IoT     diff +0.1423  W/T/L 9/0/1  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0002  W/T/L 5/0/5  p 0.5000  Holm 1.0000
+   CICIoT2023  diff -0.0212  W/T/L 3/0/7  p 0.9473  Holm 1.0000
+   CICIDS2017  diff +0.0183  W/T/L 9/0/1  p 0.0029  Holm 0.0088
+-- partitions: AURA Stouffer C05 vs LUNAR tuned C05 (greater)
+   TON-IoT     diff +0.1259  W/T/L 8/0/2  p 0.0049  Holm 0.0146
+   Edge-IIoT   diff -0.0002  W/T/L 5/0/5  p 0.5000  Holm 1.0000
+   CICIoT2023  diff -0.0205  W/T/L 4/0/6  p 0.9199  Holm 1.0000
+   CICIDS2017  diff +0.0176  W/T/L 9/0/1  p 0.0029  Holm 0.0117
+-- partitions: AURA Stouffer C05 vs AURA Fisher C05 (two-sided) (two-sided)
+   TON-IoT     diff +0.0569  W/T/L 8/1/1  p 0.0195  Holm 0.0586
+   Edge-IIoT   diff -0.0004  W/T/L 1/1/8  p 0.0273  Holm 0.0586
+   CICIoT2023  diff -0.0004  W/T/L 4/2/4  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0032  W/T/L 8/0/2  p 0.0137  Holm 0.0547
+-- partitions: AURA Stouffer S vs AURA Stouffer C05 (cost) (greater)
+   TON-IoT     diff +0.2104  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0145  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0212  W/T/L 7/0/3  p 0.0801  Holm 0.0801
+   CICIDS2017  diff +0.0188  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+partition-level means (mean over 2 seeds), AURA Stouffer C05 minus LUNAR C05, wins over 5 partitions:
+   S TON-IoT     +0.008 +0.008 +0.006 -0.000 +0.007  wins 4/5
+   S Edge-IIoT   -0.000 -0.000 -0.000 -0.001 -0.000  wins 0/5
+   S CICIoT2023  +0.000 +0.006 -0.002 +0.003 -0.006  wins 3/5
+   S CICIDS2017  +0.029 +0.029 +0.024 -0.016 +0.020  wins 4/5
+   C05 TON-IoT     +0.205 +0.142 +0.182 +0.003 +0.179  wins 5/5
+   C05 Edge-IIoT   -0.002 +0.001 +0.000 +0.001 -0.002  wins 3/5
+   C05 CICIoT2023  -0.085 +0.002 -0.002 -0.006 -0.014  wins 1/5
+   C05 CICIDS2017  +0.022 +0.027 +0.022 -0.001 +0.021  wins 4/5
+AURA Stouffer C05 FPR per partition range:
+   TON-IoT     min 0.041 max 0.057
+   Edge-IIoT   min 0.042 max 0.065
+   CICIoT2023  min 0.005 max 0.083
+   CICIDS2017  min 0.049 max 0.052
+LUNAR tuned hparam choices: {('CICIDS2017', 'n_neighbours=20'): 4, ('CICIDS2017', 'n_neighbours=10'): 2, ('CICIDS2017', 'n_neighbours=5'): 2, ('CICIDS2017', 'n_neighbours=50'): 2, ('CICIoT2023', 'n_neighbours=5'): 5, ('CICIoT2023', 'n_neighbours=10'): 3, ('CICIoT2023', 'n_neighbours=50'): 2, ('Edge-IIoT', 'n_neighbours=5'): 10, ('TON-IoT', 'n_neighbours=5'): 6, ('TON-IoT', 'n_neighbours=10'): 4}
+====================================================================================================
+6. Day-ordered CICIDS2017 (5 seeds)
+[thursday] macro_f1 / recall / roc_auc / benign_fpr / oracle
+   V3_smooth_stouffer_S               0.466+-0.030 0.041 0.651 0.127 0.503 n=5
+   V3_smooth_stouffer_C05             0.487+-0.005 0.026 0.651 0.056 0.503 n=5
+   V3_mondrian_stouffer_C05           0.480+-0.008 0.016 0.651 0.076 0.503 n=5
+   V3_aci_phi01_stouffer_C05          0.489+-0.002 0.031 0.651 0.049 0.503 n=5 n_audited 11680 alpha_end 0.0444
+   V3_aci_phi05_stouffer_C05          0.489+-0.002 0.035 0.651 0.050 0.503 n=5 n_audited 58083 alpha_end 0.0503
+   REL_V2_conf_S                      0.465+-0.029 0.043 0.654 0.131 0.502 n=5
+   REL_V2_conf_C05                    0.487+-0.005 0.026 0.654 0.056 0.502 n=5
+   AE_C01                             0.502+-0.000 0.006 0.591 0.003 0.518 n=5
+   AE_C05                             0.490+-0.005 0.057 0.591 0.052 0.518 n=5
+   AE_S                               0.502+-0.013 0.046 0.591 0.026 0.518 n=5
+   ECOD_C01                           0.494+-0.000 0.018 0.757 0.028 0.501 n=5
+   ECOD_C05                           0.479+-0.000 0.056 0.757 0.086 0.501 n=5
+   ECOD_S                             0.447+-0.000 0.097 0.757 0.195 0.501 n=5
+   IFOREST_C01                        0.501+-0.000 0.003 0.710 0.002 0.506 n=5
+   IFOREST_C05                        0.496+-0.000 0.053 0.710 0.037 0.506 n=5
+   IFOREST_S                          0.488+-0.002 0.054 0.710 0.058 0.506 n=5
+   LUNAR_C01                          0.499+-0.001 0.005 0.462 0.007 0.501 n=5
+   LUNAR_C05                          0.455+-0.000 0.058 0.462 0.167 0.501 n=5
+   LUNAR_S                            0.483+-0.006 0.053 0.462 0.074 0.501 n=5
+[friday] macro_f1 / recall / roc_auc / benign_fpr / oracle
+   V3_smooth_stouffer_S               0.682+-0.097 0.509 0.845 0.133 0.822 n=5
+   V3_smooth_stouffer_C05             0.599+-0.031 0.327 0.845 0.106 0.822 n=5
+   V3_recal_stouffer_C05              0.621+-0.048 0.388 0.842 0.135 0.822 n=5
+   V3_mondrian_stouffer_C05           0.565+-0.079 0.284 0.845 0.110 0.822 n=5
+   V3_aci_phi01_stouffer_C05          0.457+-0.047 0.106 0.845 0.052 0.822 n=5 n_audited 11680 alpha_end 0.0444
+   V3_aci_phi05_stouffer_C05          0.457+-0.035 0.105 0.845 0.051 0.822 n=5 n_audited 58083 alpha_end 0.0503
+   REL_V2_conf_S                      0.689+-0.094 0.519 0.845 0.132 0.823 n=5
+   REL_V2_conf_C05                    0.599+-0.032 0.326 0.845 0.105 0.823 n=5
+   REL_V2_conf_C05_recal_unlabelled   0.621+-0.049 0.388 0.843 0.135 0.823 n=5
+   AE_C01                             0.564+-0.013 0.233 0.825 0.042 0.811 n=5
+   AE_C01_recal_unlabelled            0.593+-0.011 0.324 0.825 0.115 0.811 n=5
+   AE_C05                             0.592+-0.011 0.315 0.825 0.105 0.811 n=5
+   AE_C05_recal_unlabelled            0.603+-0.011 0.363 0.825 0.144 0.811 n=5
+   AE_S                               0.596+-0.008 0.297 0.825 0.071 0.811 n=5
+   ECOD_C01                           0.365+-0.000 0.003 0.608 0.039 0.636 n=5
+   ECOD_C01_recal_unlabelled          0.410+-0.000 0.073 0.608 0.111 0.636 n=5
+   ECOD_C05                           0.408+-0.000 0.067 0.608 0.100 0.636 n=5
+   ECOD_C05_recal_unlabelled          0.401+-0.000 0.080 0.608 0.154 0.636 n=5
+   ECOD_S                             0.496+-0.000 0.274 0.608 0.261 0.636 n=5
+   IFOREST_C01                        0.366+-0.001 0.000 0.658 0.020 0.659 n=5
+   IFOREST_C01_recal_unlabelled       0.449+-0.039 0.113 0.658 0.093 0.659 n=5
+   IFOREST_C05                        0.424+-0.002 0.079 0.658 0.082 0.659 n=5
+   IFOREST_C05_recal_unlabelled       0.558+-0.000 0.283 0.658 0.134 0.659 n=5
+   IFOREST_S                          0.559+-0.012 0.266 0.658 0.105 0.659 n=5
+   LUNAR_C01                          0.518+-0.017 0.174 0.890 0.045 0.829 n=5
+   LUNAR_C01_recal_unlabelled         0.803+-0.008 0.717 0.890 0.121 0.829 n=5
+   LUNAR_C05                          0.797+-0.009 0.694 0.890 0.112 0.829 n=5
+   LUNAR_C05_recal_unlabelled         0.810+-0.008 0.773 0.890 0.153 0.829 n=5
+   LUNAR_S                            0.665+-0.035 0.416 0.890 0.083 0.829 n=5
+Mondrian Friday: n_categories 10.8, cat_fpr_maxdev 0.333; pooled maxdev 0.527
+ACI phi .01 per day n_audited: {'friday': 11680.0, 'thursday': 11680.0} n_feedback {'friday': 8737.4, 'thursday': 8737.4}
+ACI phi .01 per-seed FPR: {'min': {'friday': 0.043, 'thursday': 0.046}, 'max': {'friday': 0.057, 'thursday': 0.057}}
+default per-seed Friday FPR: [0.109, 0.093, 0.112, 0.099, 0.114]
+====================================================================================================
+7. Sensitivity (release Fisher model, train-only, split 42, 3 seeds)
+[V2_conf_S]
+setting             TON-IoT  Edge-IIoT  CICIoT2023  CICIDS2017
+factor     value                                              
+cal_frac   0.1        0.963      1.000       0.896       0.865
+           0.25       0.961      1.000       0.900       0.866
+           0.75       0.966      1.000       0.898       0.862
+cal_size   1000       0.963      0.999         NaN       0.862
+           200        0.964      1.000         NaN       0.858
+           4000       0.964        NaN         NaN       0.863
+default    default    0.965      0.999       0.899       0.866
+grid_step  0.05       0.965      0.999       0.900       0.867
+           0.2        0.963      0.999       0.901       0.868
+           0.25       0.965      0.999       0.898       0.866
+k_clusters 2          0.969      1.000       0.899       0.838
+           4          0.962      1.000       0.899       0.860
+           6          0.962      0.999       0.899       0.866
+           8          0.962      0.999       0.891       0.865
+latent_dim 32         0.966      1.000       0.899       0.859
+           8          0.964      1.000       0.900       0.833
+max |delta| from default: {'TON-IoT': 0.004, 'Edge-IIoT': 0.0, 'CICIoT2023': 0.008, 'CICIDS2017': 0.033}
+[V2_conf_C05]
+setting             TON-IoT  Edge-IIoT  CICIoT2023  CICIDS2017
+factor     value                                              
+cal_frac   0.1        0.724      0.985       0.316       0.844
+           0.25       0.773      0.986       0.897       0.843
+           0.75       0.766      0.984       0.886       0.843
+cal_size   1000       0.782      0.981         NaN       0.844
+           200        0.833      0.976         NaN       0.859
+           4000       0.763        NaN         NaN       0.842
+default    default    0.777      0.985       0.839       0.843
+grid_step  0.05       0.776      0.985       0.839       0.844
+           0.2        0.769      0.985       0.838       0.844
+           0.25       0.771      0.985       0.836       0.845
+k_clusters 2          0.848      0.985       0.839       0.826
+           4          0.719      0.987       0.839       0.841
+           6          0.687      0.985       0.838       0.844
+           8          0.687      0.985       0.831       0.845
+latent_dim 32         0.791      0.986       0.897       0.843
+           8          0.699      0.984       0.894       0.821
+max |delta| from default: {'TON-IoT': 0.089, 'Edge-IIoT': 0.009, 'CICIoT2023': 0.523, 'CICIDS2017': 0.022}
+[|B| by setting]
+setting             CICIDS2017  CICIoT2023  Edge-IIoT  TON-IoT
+factor     value                                              
+cal_frac   0.1         20951.0        19.0      243.0    500.0
+           0.25        52377.0        47.0      608.0   1250.0
+           0.75       157129.0       140.0     1823.0   3750.0
+cal_size   1000          500.0         NaN      500.0    500.0
+           200           100.0         NaN      100.0    100.0
+           4000         2000.0         NaN        NaN   2000.0
+default    default    104753.0        93.0     1215.0   2500.0
+grid_step  0.05       104753.0        93.0     1215.0   2500.0
+           0.2        104753.0        93.0     1215.0   2500.0
+           0.25       104753.0        93.0     1215.0   2500.0
+k_clusters 2          104753.0        93.0     1215.0   2500.0
+           4          104753.0        93.0     1215.0   2500.0
+           6          104753.0        93.0     1215.0   2500.0
+           8          104753.0        93.0     1215.0   2500.0
+latent_dim 32         104753.0        93.0     1215.0   2500.0
+           8          104753.0        93.0     1215.0   2500.0
+====================================================================================================
+8. DDoS+DoS hold-out (CICIoT2023)
+                            recall         macro_f1         benign_fpr        
+                              mean     std     mean     std       mean     std
+variant            test                                                       
+V0_B3              holdout  0.9989  0.0019   0.4997  0.0005        NaN     NaN
+                   test     0.8881  0.0106   0.8539  0.0148     0.1220  0.0605
+V1_comp            holdout  1.0000  0.0000   1.0000  0.0000        NaN     NaN
+                   test     0.8999  0.0035   0.8655  0.0026     0.1183  0.0120
+V1_wo_x            holdout  0.9896  0.0265   0.4973  0.0069        NaN     NaN
+                   test     0.8785  0.0118   0.8539  0.0066     0.0997  0.0278
+V2_best_single_C01 holdout  0.0000  0.0000   0.0000  0.0000        NaN     NaN
+                   test     0.0000  0.0000   0.1935  0.0000     0.0000  0.0000
+V2_best_single_C05 holdout  0.7962  0.4198   0.7490  0.4256        NaN     NaN
+                   test     0.6919  0.3655   0.7265  0.2812     0.0398  0.0288
+V2_best_single_S   holdout  1.0000  0.0000   1.0000  0.0000        NaN     NaN
+                   test     0.8990  0.0104   0.8642  0.0048     0.1199  0.0276
+V2_conf_C01        holdout  0.0000  0.0000   0.0000  0.0000        NaN     NaN
+                   test     0.0000  0.0000   0.1935  0.0000     0.0000  0.0000
+V2_conf_C05        holdout  0.9874  0.0288   0.6467  0.2439        NaN     NaN
+                   test     0.8295  0.0991   0.8344  0.0660     0.0470  0.0286
+V2_conf_S          holdout  1.0000  0.0000   0.9500  0.1581        NaN     NaN
+                   test     0.8958  0.0079   0.8654  0.0049     0.1083  0.0264
+V2_wo_x_C05        holdout  0.7989  0.3200   0.4197  0.1552        NaN     NaN
+                   test     0.7456  0.2673   0.7682  0.2050     0.0425  0.0213
+V2_wo_x_S          holdout  0.9995  0.0005   0.4999  0.0001        NaN     NaN
+                   test     0.8875  0.0122   0.8558  0.0035     0.1159  0.0336
+n_heldout [72187] seeds 10 n_val_dos_like [0]
+====================================================================================================
+9. Conditional spread for |B| = 93 at alpha 0.05, and binomial test-sampling sd for 372 benign flows
+   conservative rule: Beta(4,90) mean 0.043 q95 0.081 q99 0.104 q999 0.133
+   smoothed rule (approx. Beta(a(m+1),(1-a)(m+1))): q05 0.019 q95 0.091 q99 0.115; sd 0.022
+   binomial sd of a rate of 0.05 over 372 flows: 0.011
+Average ranks (Macro-F1, S rule table): baselines = release values printed in the manuscript (Table main); AURA rows = v6 default
+           mean  worst  avg_rank
+AURA-S    0.929  0.855     1.625
+LUNAR     0.924  0.840     1.875
+AURA-C    0.864  0.741     3.750
+AE        0.853  0.711     4.125
+DAGMM     0.808  0.733     5.875
+IForest   0.775  0.750     6.250
+DeepSVDD  0.801  0.673     6.750
+DIF       0.672  0.494     8.000
+HS-Trees  0.763  0.619     8.250
+ECOD      0.691  0.575     8.500
+Selections of the default model (K mode):
+   TON-IoT     K range 2-12 mode 2
+   Edge-IIoT   K range 2-12 mode 12
+   CICIoT2023  K range 2-12 mode 2
+   CICIDS2017  K range 6-12 mode 12
+====================================================================================================
+10. exp13 Mondrian confirmation: train-only preprocessing, smoothed p-values; held-out = split seeds 101-404
+fit_scope counts: {('CICIDS2017', 'train'): 10, ('CICIoT2023', 'train'): 10, ('Edge-IIoT', 'train'): 10, ('TON-IoT', 'all'): 2, ('TON-IoT', 'train'): 10}
+#### HELD-OUT 101-404
+[macro_f1 alpha 0.05] / [benign_fpr]
+AURA-Fisher C_pooled B              0.680         0.985         0.891         0.838         mean 0.848
+   fpr                              0.050         0.048         0.046         0.050         mean 0.049
+AURA-Fisher C_mondrian_auraK B      0.892         0.985         0.891         0.841         mean 0.902
+   fpr                              0.048         0.048         0.046         0.050         mean 0.048
+AURA-Fisher C_mondrian_ownK B       0.928         0.985         0.891         0.849         mean 0.913
+   fpr                              0.048         0.050         0.046         0.050         mean 0.049
+AURA-Stouffer C_pooled B            0.732         0.985         0.890         0.839         mean 0.862
+   fpr                              0.049         0.048         0.043         0.050         mean 0.048
+AURA-Stouffer C_mondrian_auraK B    0.887         0.985         0.890         0.841         mean 0.901
+   fpr                              0.047         0.049         0.043         0.050         mean 0.047
+AURA-Stouffer C_mondrian_ownK B     0.935         0.984         0.890         0.852         mean 0.915
+   fpr                              0.047         0.052         0.043         0.050         mean 0.048
+LUNAR C_pooled B                    0.605         0.986         0.891         0.822         mean 0.826
+   fpr                              0.049         0.047         0.047         0.050         mean 0.048
+LUNAR C_mondrian_auraK B            0.897         0.985         0.891         0.839         mean 0.903
+   fpr                              0.048         0.048         0.047         0.050         mean 0.048
+LUNAR C_mondrian_ownK B             0.945         0.985         0.891         0.848         mean 0.917
+   fpr                              0.049         0.048         0.047         0.050         mean 0.049
+LUNAR C_pooled AB                   0.610         0.985         0.893         0.822         mean 0.828
+   fpr                              0.050         0.049         0.051         0.050         mean 0.050
+LUNAR C_mondrian_auraK AB           0.904         0.985         0.893         0.839         mean 0.905
+   fpr                              0.049         0.049         0.051         0.050         mean 0.050
+LUNAR C_mondrian_ownK AB            0.967         0.985         0.893         0.848         mean 0.923
+   fpr                              0.051         0.049         0.051         0.050         mean 0.050
+KNN C_pooled B                      0.656         0.985         0.504         0.796         mean 0.735
+   fpr                              0.049         0.050         0.047         0.050         mean 0.049
+KNN C_mondrian_auraK B              0.887         0.985         0.504         0.786         mean 0.790
+   fpr                              0.047         0.051         0.047         0.050         mean 0.049
+KNN C_mondrian_ownK B               0.919         0.984         0.504         0.809         mean 0.804
+   fpr                              0.049         0.052         0.047         0.050         mean 0.049
+KNN C_pooled AB                     0.673         0.985         0.569         0.796         mean 0.756
+   fpr                              0.051         0.049         0.044         0.050         mean 0.049
+KNN C_mondrian_auraK AB             0.897         0.985         0.569         0.786         mean 0.809
+   fpr                              0.049         0.050         0.044         0.050         mean 0.048
+KNN C_mondrian_ownK AB              0.950         0.984         0.569         0.809         mean 0.828
+   fpr                              0.050         0.052         0.044         0.050         mean 0.049
+AE C_pooled B                       0.291         0.984         0.714         0.793         mean 0.695
+   fpr                              0.046         0.053         0.044         0.050         mean 0.048
+AE C_mondrian_auraK B               0.414         0.983         0.714         0.792         mean 0.726
+   fpr                              0.046         0.055         0.044         0.050         mean 0.049
+AE C_mondrian_ownK B                0.447         0.984         0.714         0.801         mean 0.736
+   fpr                              0.049         0.053         0.044         0.050         mean 0.049
+AE C_pooled AB                      0.301         0.985         0.790         0.793         mean 0.717
+   fpr                              0.047         0.050         0.049         0.050         mean 0.049
+AE C_mondrian_auraK AB              0.419         0.985         0.790         0.793         mean 0.747
+   fpr                              0.046         0.051         0.049         0.050         mean 0.049
+AE C_mondrian_ownK AB               0.460         0.985         0.790         0.801         mean 0.759
+   fpr                              0.048         0.050         0.049         0.050         mean 0.049
+[macro_f1 alpha 0.01] / [benign_fpr]
+AURA-Fisher C_pooled B              0.350         0.997         0.450         0.835         mean 0.658
+   fpr                              0.009         0.011         0.010         0.010         mean 0.010
+AURA-Fisher C_mondrian_auraK B      0.319         0.991         0.450         0.822         mean 0.646
+   fpr                              0.009         0.011         0.010         0.010         mean 0.010
+AURA-Fisher C_mondrian_ownK B       0.330         0.971         0.450         0.837         mean 0.647
+   fpr                              0.009         0.011         0.010         0.010         mean 0.010
+AURA-Stouffer C_pooled B            0.440         0.997         0.459         0.843         mean 0.685
+   fpr                              0.010         0.011         0.009         0.010         mean 0.010
+AURA-Stouffer C_mondrian_auraK B    0.495         0.993         0.459         0.829         mean 0.694
+   fpr                              0.009         0.011         0.009         0.010         mean 0.010
+AURA-Stouffer C_mondrian_ownK B     0.464         0.969         0.459         0.839         mean 0.683
+   fpr                              0.009         0.011         0.009         0.010         mean 0.010
+LUNAR C_pooled B                    0.373         0.997         0.533         0.839         mean 0.685
+   fpr                              0.009         0.010         0.010         0.010         mean 0.010
+LUNAR C_mondrian_auraK B            0.460         0.993         0.533         0.831         mean 0.704
+   fpr                              0.009         0.010         0.010         0.010         mean 0.010
+LUNAR C_mondrian_ownK B             0.439         0.997         0.533         0.848         mean 0.704
+   fpr                              0.009         0.010         0.010         0.010         mean 0.010
+LUNAR C_pooled AB                   0.416         0.997         0.610         0.839         mean 0.715
+   fpr                              0.010         0.010         0.004         0.010         mean 0.009
+LUNAR C_mondrian_auraK AB           0.402         0.997         0.610         0.833         mean 0.711
+   fpr                              0.009         0.009         0.004         0.010         mean 0.008
+LUNAR C_mondrian_ownK AB            0.430         0.997         0.610         0.848         mean 0.721
+   fpr                              0.010         0.009         0.004         0.010         mean 0.008
+KNN C_pooled B                      0.246         0.997         0.026         0.794         mean 0.516
+   fpr                              0.010         0.009         0.013         0.010         mean 0.010
+KNN C_mondrian_auraK B              0.273         0.953         0.026         0.728         mean 0.495
+   fpr                              0.009         0.010         0.013         0.010         mean 0.010
+KNN C_mondrian_ownK B               0.287         0.915         0.026         0.753         mean 0.495
+   fpr                              0.009         0.011         0.013         0.010         mean 0.011
+KNN C_pooled AB                     0.248         0.998         0.039         0.794         mean 0.520
+   fpr                              0.010         0.008         0.016         0.010         mean 0.011
+KNN C_mondrian_auraK AB             0.291         0.997         0.039         0.728         mean 0.514
+   fpr                              0.010         0.009         0.016         0.010         mean 0.011
+KNN C_mondrian_ownK AB              0.349         0.940         0.039         0.758         mean 0.521
+   fpr                              0.010         0.010         0.016         0.010         mean 0.011
+AE C_pooled B                       0.194         0.997         0.435         0.820         mean 0.612
+   fpr                              0.010         0.010         0.015         0.010         mean 0.011
+AE C_mondrian_auraK B               0.222         0.979         0.435         0.786         mean 0.606
+   fpr                              0.009         0.010         0.015         0.010         mean 0.011
+AE C_mondrian_ownK B                0.236         0.971         0.435         0.798         mean 0.610
+   fpr                              0.010         0.011         0.015         0.010         mean 0.012
+AE C_pooled AB                      0.192         0.997         0.401         0.820         mean 0.602
+   fpr                              0.010         0.010         0.009         0.010         mean 0.010
+AE C_mondrian_auraK AB              0.223         0.993         0.401         0.787         mean 0.601
+   fpr                              0.009         0.010         0.009         0.010         mean 0.010
+AE C_mondrian_ownK AB               0.253         0.966         0.401         0.805         mean 0.606
+   fpr                              0.010         0.011         0.009         0.010         mean 0.010
+[S rule macro_f1]
+AURA-Fisher S                       0.962         1.000         0.892         0.851         mean 0.926
+AURA-Stouffer S                     0.962         1.000         0.892         0.855         mean 0.927
+LUNAR S                             0.958         1.000         0.892         0.842         mean 0.923
+KNN S                               0.958         1.000         0.862         0.806         mean 0.907
+AE S                                0.760         0.999         0.867         0.825         mean 0.863
+-- HELD-OUT 101-404: AURA-Fisher C pooled B vs LUNAR C pooled AB (greater)
+   TON-IoT     diff +0.0697  W/T/L 7/0/1  p 0.0117  Holm 0.0469
+   Edge-IIoT   diff +0.0003  W/T/L 6/0/2  p 0.2305  Holm 0.4609
+   CICIoT2023  diff -0.0028  W/T/L 5/0/3  p 0.6289  Holm 0.6289
+   CICIDS2017  diff +0.0160  W/T/L 7/0/1  p 0.0117  Holm 0.0469
+-- HELD-OUT 101-404: AURA-Fisher C pooled B vs LUNAR C pooled B (greater)
+   TON-IoT     diff +0.0746  W/T/L 7/0/1  p 0.0078  Holm 0.0312
+   Edge-IIoT   diff -0.0004  W/T/L 4/0/4  p 0.6797  Holm 0.9453
+   CICIoT2023  diff -0.0005  W/T/L 4/0/4  p 0.4727  Holm 0.9453
+   CICIDS2017  diff +0.0162  W/T/L 7/0/1  p 0.0117  Holm 0.0352
+-- HELD-OUT 101-404: AURA-Fisher C pooled B vs KNN C pooled AB (greater)
+   TON-IoT     diff +0.0070  W/T/L 3/0/5  p 0.4727  Holm 0.6406
+   Edge-IIoT   diff +0.0003  W/T/L 5/0/3  p 0.3203  Holm 0.6406
+   CICIoT2023  diff +0.3215  W/T/L 8/0/0  p 0.0039  Holm 0.0156
+   CICIDS2017  diff +0.0415  W/T/L 8/0/0  p 0.0039  Holm 0.0156
+-- HELD-OUT 101-404: AURA-Fisher C pooled B vs AE C pooled AB (greater)
+   TON-IoT     diff +0.3791  W/T/L 8/0/0  p 0.0039  Holm 0.0156
+   Edge-IIoT   diff +0.0004  W/T/L 5/0/3  p 0.2734  Holm 0.2734
+   CICIoT2023  diff +0.1009  W/T/L 8/0/0  p 0.0039  Holm 0.0156
+   CICIDS2017  diff +0.0448  W/T/L 8/0/0  p 0.0039  Holm 0.0156
+-- HELD-OUT 101-404: AURA-Fisher S vs LUNAR S (greater)
+   TON-IoT     diff +0.0046  W/T/L 7/0/1  p 0.0078  Holm 0.0312
+   Edge-IIoT   diff -0.0003  W/T/L 0/0/8  p 1.0000  Holm 1.0000
+   CICIoT2023  diff -0.0003  W/T/L 4/0/4  p 0.5273  Holm 1.0000
+   CICIDS2017  diff +0.0091  W/T/L 6/0/2  p 0.0977  Holm 0.2930
+-- HELD-OUT 101-404: AURA-Fisher S vs LUNAR S (two-sided) (two-sided)
+   TON-IoT     diff +0.0046  W/T/L 7/0/1  p 0.0156  Holm 0.0469
+   Edge-IIoT   diff -0.0003  W/T/L 0/0/8  p 0.0078  Holm 0.0312
+   CICIoT2023  diff -0.0003  W/T/L 4/0/4  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0091  W/T/L 6/0/2  p 0.1953  Holm 0.3906
+-- HELD-OUT 101-404: Stouffer vs Fisher C pooled (two-sided) (two-sided)
+   TON-IoT     diff +0.0525  W/T/L 6/2/0  p 0.0312  Holm 0.1250
+   Edge-IIoT   diff +0.0001  W/T/L 3/3/2  p 0.4375  Holm 0.8750
+   CICIoT2023  diff -0.0007  W/T/L 3/0/5  p 0.5469  Holm 0.8750
+   CICIDS2017  diff +0.0012  W/T/L 7/0/1  p 0.0547  Holm 0.1641
+-- HELD-OUT 101-404: Stouffer vs Fisher C pooled (one-sided) (greater)
+   TON-IoT     diff +0.0525  W/T/L 6/2/0  p 0.0156  Holm 0.0625
+   Edge-IIoT   diff +0.0001  W/T/L 3/3/2  p 0.2188  Holm 0.4375
+   CICIoT2023  diff -0.0007  W/T/L 3/0/5  p 0.7695  Holm 0.7695
+   CICIDS2017  diff +0.0012  W/T/L 7/0/1  p 0.0273  Holm 0.0820
+-- HELD-OUT 101-404: AURA-Fisher Mondrian ownK B vs LUNAR Mondrian ownK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0391  W/T/L 3/0/5  p 0.3828  Holm 1.0000
+   Edge-IIoT   diff -0.0003  W/T/L 3/0/5  p 0.5469  Holm 1.0000
+   CICIoT2023  diff -0.0028  W/T/L 5/0/3  p 0.8438  Holm 1.0000
+   CICIDS2017  diff +0.0009  W/T/L 3/0/5  p 1.0000  Holm 1.0000
+-- HELD-OUT 101-404: AURA-Stouffer Mondrian ownK B vs LUNAR Mondrian ownK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0316  W/T/L 4/0/4  p 0.6406  Holm 1.0000
+   Edge-IIoT   diff -0.0008  W/T/L 3/0/5  p 0.4609  Holm 1.0000
+   CICIoT2023  diff -0.0035  W/T/L 2/0/6  p 0.2500  Holm 1.0000
+   CICIDS2017  diff +0.0031  W/T/L 5/0/3  p 0.5469  Holm 1.0000
+-- HELD-OUT 101-404: AURA-Fisher Mondrian auraK B vs LUNAR Mondrian auraK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0120  W/T/L 5/0/3  p 0.9453  Holm 1.0000
+   Edge-IIoT   diff +0.0003  W/T/L 5/0/3  p 0.7422  Holm 1.0000
+   CICIoT2023  diff -0.0028  W/T/L 5/0/3  p 0.8438  Holm 1.0000
+   CICIDS2017  diff +0.0021  W/T/L 6/0/2  p 0.4609  Holm 1.0000
+-- HELD-OUT 101-404: AURA-Fisher Mondrian ownK B vs LUNAR Mondrian ownK B (two-sided) (two-sided)
+   TON-IoT     diff -0.0174  W/T/L 3/0/5  p 0.1953  Holm 0.7812
+   Edge-IIoT   diff -0.0007  W/T/L 4/0/4  p 0.3125  Holm 0.9375
+   CICIoT2023  diff -0.0005  W/T/L 4/0/4  p 0.9453  Holm 1.0000
+   CICIDS2017  diff +0.0011  W/T/L 3/0/5  p 1.0000  Holm 1.0000
+-- HELD-OUT 101-404: AURA-Fisher Mondrian auraK B vs LUNAR Mondrian auraK B (two-sided) (two-sided)
+   TON-IoT     diff -0.0048  W/T/L 6/0/2  p 0.3125  Holm 1.0000
+   Edge-IIoT   diff +0.0001  W/T/L 5/0/3  p 0.7422  Holm 1.0000
+   CICIoT2023  diff -0.0005  W/T/L 4/0/4  p 0.9453  Holm 1.0000
+   CICIDS2017  diff +0.0021  W/T/L 5/0/3  p 0.5469  Holm 1.0000
+-- HELD-OUT 101-404: AURA-Stouffer Mondrian auraK B vs LUNAR Mondrian auraK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0163  W/T/L 4/0/4  p 0.6406  Holm 1.0000
+   Edge-IIoT   diff +0.0001  W/T/L 4/0/4  p 1.0000  Holm 1.0000
+   CICIoT2023  diff -0.0035  W/T/L 2/0/6  p 0.2500  Holm 1.0000
+   CICIDS2017  diff +0.0022  W/T/L 5/0/3  p 0.5469  Holm 1.0000
+-- HELD-OUT 101-404: AURA-Fisher Mondrian auraK vs pooled (two-sided) (two-sided)
+   TON-IoT     diff +0.2120  W/T/L 7/0/1  p 0.0156  Holm 0.0625
+   Edge-IIoT   diff +0.0000  W/T/L 5/0/3  p 0.9453  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/8/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0034  W/T/L 4/0/4  p 0.4609  Holm 1.0000
+-- HELD-OUT 101-404: LUNAR Mondrian ownK AB vs pooled AB (two-sided) (two-sided)
+   TON-IoT     diff +0.3567  W/T/L 8/0/0  p 0.0078  Holm 0.0312
+   Edge-IIoT   diff -0.0000  W/T/L 4/0/4  p 0.8438  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/8/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0266  W/T/L 8/0/0  p 0.0078  Holm 0.0312
+partition-level wins AURA-Fisher C pooled B - LUNAR C pooled AB:
+   TON-IoT     +0.084 +0.024 +0.003 +0.167 wins 4/4
+   Edge-IIoT   +0.001 -0.001 +0.001 -0.000 wins 2/4
+   CICIoT2023  +0.006 +0.001 -0.004 -0.014 wins 2/4
+   CICIDS2017  +0.025 +0.020 -0.000 +0.019 wins 3/4
+#### ALL 5 partitions
+[macro_f1 alpha 0.05] / [benign_fpr]
+AURA-Fisher C_pooled B              0.694         0.985         0.887         0.839         mean 0.851
+   fpr                              0.049         0.049         0.048         0.050         mean 0.049
+AURA-Fisher C_mondrian_auraK B      0.909         0.985         0.887         0.842         mean 0.906
+   fpr                              0.047         0.048         0.048         0.050         mean 0.048
+AURA-Fisher C_mondrian_ownK B       0.938         0.985         0.887         0.851         mean 0.915
+   fpr                              0.048         0.050         0.048         0.050         mean 0.049
+AURA-Stouffer C_pooled B            0.747         0.985         0.882         0.840         mean 0.864
+   fpr                              0.049         0.048         0.049         0.050         mean 0.049
+AURA-Stouffer C_mondrian_auraK B    0.903         0.985         0.882         0.843         mean 0.903
+   fpr                              0.046         0.049         0.049         0.050         mean 0.049
+AURA-Stouffer C_mondrian_ownK B     0.942         0.985         0.882         0.852         mean 0.915
+   fpr                              0.047         0.051         0.049         0.050         mean 0.049
+LUNAR C_pooled B                    0.607         0.986         0.890         0.822         mean 0.826
+   fpr                              0.048         0.046         0.049         0.050         mean 0.048
+LUNAR C_mondrian_auraK B            0.909         0.985         0.890         0.839         mean 0.906
+   fpr                              0.047         0.048         0.049         0.050         mean 0.048
+LUNAR C_mondrian_ownK B             0.951         0.985         0.890         0.849         mean 0.919
+   fpr                              0.048         0.049         0.049         0.050         mean 0.049
+LUNAR C_pooled AB                   0.611         0.985         0.894         0.822         mean 0.828
+   fpr                              0.049         0.049         0.048         0.050         mean 0.049
+LUNAR C_mondrian_auraK AB           0.916         0.985         0.894         0.839         mean 0.909
+   fpr                              0.048         0.049         0.048         0.050         mean 0.049
+LUNAR C_mondrian_ownK AB            0.968         0.985         0.894         0.849         mean 0.924
+   fpr                              0.049         0.049         0.048         0.050         mean 0.049
+KNN C_pooled B                      0.663         0.985         0.505         0.796         mean 0.737
+   fpr                              0.048         0.050         0.051         0.050         mean 0.050
+KNN C_mondrian_auraK B              0.902         0.984         0.505         0.787         mean 0.795
+   fpr                              0.047         0.052         0.051         0.050         mean 0.050
+KNN C_mondrian_ownK B               0.929         0.984         0.505         0.810         mean 0.807
+   fpr                              0.048         0.053         0.051         0.050         mean 0.050
+KNN C_pooled AB                     0.676         0.985         0.628         0.796         mean 0.771
+   fpr                              0.049         0.050         0.045         0.050         mean 0.049
+KNN C_mondrian_auraK AB             0.910         0.984         0.628         0.787         mean 0.828
+   fpr                              0.048         0.051         0.045         0.050         mean 0.048
+KNN C_mondrian_ownK AB              0.954         0.984         0.628         0.810         mean 0.844
+   fpr                              0.048         0.053         0.045         0.050         mean 0.049
+AE C_pooled B                       0.288         0.984         0.710         0.793         mean 0.694
+   fpr                              0.047         0.052         0.048         0.050         mean 0.049
+AE C_mondrian_auraK B               0.437         0.984         0.710         0.794         mean 0.731
+   fpr                              0.047         0.054         0.048         0.050         mean 0.050
+AE C_mondrian_ownK B                0.450         0.984         0.710         0.800         mean 0.736
+   fpr                              0.050         0.053         0.048         0.050         mean 0.050
+AE C_pooled AB                      0.296         0.985         0.792         0.793         mean 0.716
+   fpr                              0.047         0.050         0.051         0.050         mean 0.050
+AE C_mondrian_auraK AB              0.441         0.985         0.792         0.794         mean 0.753
+   fpr                              0.046         0.051         0.051         0.050         mean 0.050
+AE C_mondrian_ownK AB               0.459         0.985         0.792         0.800         mean 0.759
+   fpr                              0.048         0.049         0.051         0.050         mean 0.050
+[macro_f1 alpha 0.01] / [benign_fpr]
+AURA-Fisher C_pooled B              0.363         0.997         0.465         0.838         mean 0.666
+   fpr                              0.009         0.010         0.009         0.010         mean 0.010
+AURA-Fisher C_mondrian_auraK B      0.361         0.992         0.465         0.829         mean 0.662
+   fpr                              0.009         0.011         0.009         0.010         mean 0.010
+AURA-Fisher C_mondrian_ownK B       0.360         0.976         0.465         0.840         mean 0.660
+   fpr                              0.009         0.010         0.009         0.010         mean 0.010
+AURA-Stouffer C_pooled B            0.449         0.997         0.478         0.846         mean 0.693
+   fpr                              0.010         0.010         0.009         0.010         mean 0.010
+AURA-Stouffer C_mondrian_auraK B    0.518         0.994         0.478         0.835         mean 0.706
+   fpr                              0.010         0.011         0.009         0.010         mean 0.010
+AURA-Stouffer C_mondrian_ownK B     0.512         0.975         0.478         0.843         mean 0.702
+   fpr                              0.010         0.010         0.009         0.010         mean 0.010
+LUNAR C_pooled B                    0.413         0.997         0.530         0.839         mean 0.695
+   fpr                              0.009         0.010         0.009         0.010         mean 0.009
+LUNAR C_mondrian_auraK B            0.484         0.994         0.530         0.834         mean 0.710
+   fpr                              0.009         0.010         0.009         0.010         mean 0.010
+LUNAR C_mondrian_ownK B             0.466         0.997         0.530         0.850         mean 0.711
+   fpr                              0.009         0.009         0.009         0.010         mean 0.009
+LUNAR C_pooled AB                   0.448         0.997         0.590         0.839         mean 0.718
+   fpr                              0.009         0.010         0.004         0.010         mean 0.008
+LUNAR C_mondrian_auraK AB           0.437         0.997         0.590         0.835         mean 0.715
+   fpr                              0.009         0.009         0.004         0.010         mean 0.008
+LUNAR C_mondrian_ownK AB            0.431         0.997         0.590         0.850         mean 0.717
+   fpr                              0.009         0.009         0.004         0.010         mean 0.008
+KNN C_pooled B                      0.248         0.997         0.026         0.794         mean 0.516
+   fpr                              0.010         0.009         0.011         0.010         mean 0.010
+KNN C_mondrian_auraK B              0.269         0.962         0.026         0.720         mean 0.494
+   fpr                              0.009         0.010         0.011         0.010         mean 0.010
+KNN C_mondrian_ownK B               0.325         0.931         0.026         0.749         mean 0.508
+   fpr                              0.009         0.011         0.011         0.010         mean 0.010
+KNN C_pooled AB                     0.248         0.997         0.035         0.794         mean 0.519
+   fpr                              0.010         0.009         0.013         0.010         mean 0.010
+KNN C_mondrian_auraK AB             0.278         0.997         0.035         0.719         mean 0.507
+   fpr                              0.010         0.009         0.013         0.010         mean 0.010
+KNN C_mondrian_ownK AB              0.368         0.952         0.035         0.754         mean 0.527
+   fpr                              0.010         0.010         0.013         0.010         mean 0.011
+AE C_pooled B                       0.194         0.997         0.420         0.822         mean 0.608
+   fpr                              0.009         0.010         0.013         0.010         mean 0.011
+AE C_mondrian_auraK B               0.218         0.983         0.420         0.787         mean 0.602
+   fpr                              0.009         0.009         0.013         0.010         mean 0.010
+AE C_mondrian_ownK B                0.235         0.976         0.420         0.801         mean 0.608
+   fpr                              0.010         0.011         0.013         0.010         mean 0.011
+AE C_pooled AB                      0.192         0.997         0.397         0.822         mean 0.602
+   fpr                              0.009         0.009         0.008         0.010         mean 0.009
+AE C_mondrian_auraK AB              0.216         0.994         0.397         0.788         mean 0.599
+   fpr                              0.009         0.010         0.008         0.010         mean 0.009
+AE C_mondrian_ownK AB               0.247         0.972         0.397         0.805         mean 0.605
+   fpr                              0.010         0.011         0.008         0.010         mean 0.010
+[S rule macro_f1]
+AURA-Fisher S                       0.963         1.000         0.894         0.853         mean 0.927
+AURA-Stouffer S                     0.964         1.000         0.893         0.857         mean 0.928
+LUNAR S                             0.958         1.000         0.894         0.842         mean 0.923
+KNN S                               0.959         1.000         0.862         0.806         mean 0.907
+AE S                                0.744         0.999         0.869         0.826         mean 0.860
+-- ALL 5 partitions: AURA-Fisher C pooled B vs LUNAR C pooled AB (greater)
+   TON-IoT     diff +0.0832  W/T/L 9/0/1  p 0.0029  Holm 0.0117
+   Edge-IIoT   diff +0.0001  W/T/L 6/0/4  p 0.3477  Holm 0.6953
+   CICIoT2023  diff -0.0072  W/T/L 5/0/5  p 0.7539  Holm 0.7539
+   CICIDS2017  diff +0.0166  W/T/L 9/0/1  p 0.0029  Holm 0.0117
+-- ALL 5 partitions: AURA-Fisher C pooled B vs LUNAR C pooled B (greater)
+   TON-IoT     diff +0.0871  W/T/L 9/0/1  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0007  W/T/L 4/0/6  p 0.8838  Holm 1.0000
+   CICIoT2023  diff -0.0031  W/T/L 5/0/5  p 0.5771  Holm 1.0000
+   CICIDS2017  diff +0.0167  W/T/L 9/0/1  p 0.0029  Holm 0.0088
+-- ALL 5 partitions: AURA-Fisher C pooled B vs KNN C pooled AB (greater)
+   TON-IoT     diff +0.0177  W/T/L 4/0/6  p 0.3477  Holm 0.3750
+   Edge-IIoT   diff +0.0004  W/T/L 7/0/3  p 0.1875  Holm 0.3750
+   CICIoT2023  diff +0.2590  W/T/L 9/0/1  p 0.0020  Holm 0.0059
+   CICIDS2017  diff +0.0426  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- ALL 5 partitions: AURA-Fisher C pooled B vs AE C pooled AB (greater)
+   TON-IoT     diff +0.3983  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0003  W/T/L 6/0/4  p 0.3125  Holm 0.3125
+   CICIoT2023  diff +0.0952  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0457  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- ALL 5 partitions: AURA-Fisher S vs LUNAR S (greater)
+   TON-IoT     diff +0.0046  W/T/L 9/0/1  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0002  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   CICIoT2023  diff +0.0004  W/T/L 6/0/4  p 0.3477  Holm 0.6953
+   CICIDS2017  diff +0.0114  W/T/L 8/0/2  p 0.0322  Holm 0.0967
+-- ALL 5 partitions: AURA-Fisher S vs LUNAR S (two-sided) (two-sided)
+   TON-IoT     diff +0.0046  W/T/L 9/0/1  p 0.0039  Holm 0.0117
+   Edge-IIoT   diff -0.0002  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIoT2023  diff +0.0004  W/T/L 6/0/4  p 0.6953  Holm 0.6953
+   CICIDS2017  diff +0.0114  W/T/L 8/0/2  p 0.0645  Holm 0.1289
+-- ALL 5 partitions: Stouffer vs Fisher C pooled (two-sided) (two-sided)
+   TON-IoT     diff +0.0529  W/T/L 7/3/0  p 0.0156  Holm 0.0547
+   Edge-IIoT   diff +0.0001  W/T/L 4/4/2  p 0.2188  Holm 0.3203
+   CICIoT2023  diff -0.0052  W/T/L 3/0/7  p 0.1602  Holm 0.3203
+   CICIDS2017  diff +0.0014  W/T/L 9/0/1  p 0.0137  Holm 0.0547
+-- ALL 5 partitions: Stouffer vs Fisher C pooled (one-sided) (greater)
+   TON-IoT     diff +0.0529  W/T/L 7/3/0  p 0.0078  Holm 0.0273
+   Edge-IIoT   diff +0.0001  W/T/L 4/4/2  p 0.1094  Holm 0.2188
+   CICIoT2023  diff -0.0052  W/T/L 3/0/7  p 0.9346  Holm 0.9346
+   CICIDS2017  diff +0.0014  W/T/L 9/0/1  p 0.0068  Holm 0.0273
+-- ALL 5 partitions: AURA-Fisher Mondrian ownK B vs LUNAR Mondrian ownK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0301  W/T/L 4/0/6  p 0.4922  Holm 1.0000
+   Edge-IIoT   diff -0.0003  W/T/L 4/0/6  p 0.5566  Holm 1.0000
+   CICIoT2023  diff -0.0072  W/T/L 5/0/5  p 0.5566  Holm 1.0000
+   CICIDS2017  diff +0.0012  W/T/L 4/0/6  p 0.8457  Holm 1.0000
+-- ALL 5 partitions: AURA-Stouffer Mondrian ownK B vs LUNAR Mondrian ownK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0258  W/T/L 4/0/6  p 0.5566  Holm 1.0000
+   Edge-IIoT   diff -0.0007  W/T/L 4/0/6  p 0.4316  Holm 1.0000
+   CICIoT2023  diff -0.0123  W/T/L 2/0/8  p 0.0645  Holm 0.2578
+   CICIDS2017  diff +0.0031  W/T/L 6/0/4  p 0.3750  Holm 1.0000
+-- ALL 5 partitions: AURA-Fisher Mondrian auraK B vs LUNAR Mondrian auraK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0063  W/T/L 7/0/3  p 0.5566  Holm 1.0000
+   Edge-IIoT   diff +0.0003  W/T/L 7/0/3  p 0.5566  Holm 1.0000
+   CICIoT2023  diff -0.0072  W/T/L 5/0/5  p 0.5566  Holm 1.0000
+   CICIDS2017  diff +0.0031  W/T/L 8/0/2  p 0.1934  Holm 0.7734
+-- ALL 5 partitions: AURA-Fisher Mondrian ownK B vs LUNAR Mondrian ownK B (two-sided) (two-sided)
+   TON-IoT     diff -0.0128  W/T/L 4/0/6  p 0.3223  Holm 1.0000
+   Edge-IIoT   diff -0.0004  W/T/L 5/0/5  p 0.4922  Holm 1.0000
+   CICIoT2023  diff -0.0031  W/T/L 5/0/5  p 0.9219  Holm 1.0000
+   CICIDS2017  diff +0.0013  W/T/L 4/0/6  p 0.7695  Holm 1.0000
+-- ALL 5 partitions: AURA-Fisher Mondrian auraK B vs LUNAR Mondrian auraK B (two-sided) (two-sided)
+   TON-IoT     diff +0.0004  W/T/L 8/0/2  p 0.1309  Holm 0.5234
+   Edge-IIoT   diff -0.0000  W/T/L 6/0/4  p 0.9219  Holm 1.0000
+   CICIoT2023  diff -0.0031  W/T/L 5/0/5  p 0.9219  Holm 1.0000
+   CICIDS2017  diff +0.0032  W/T/L 7/0/3  p 0.2324  Holm 0.6973
+-- ALL 5 partitions: AURA-Stouffer Mondrian auraK B vs LUNAR Mondrian auraK AB (two-sided) (two-sided)
+   TON-IoT     diff -0.0128  W/T/L 5/0/5  p 0.7695  Holm 1.0000
+   Edge-IIoT   diff +0.0001  W/T/L 6/0/4  p 0.7695  Holm 1.0000
+   CICIoT2023  diff -0.0123  W/T/L 2/0/8  p 0.0645  Holm 0.2578
+   CICIDS2017  diff +0.0036  W/T/L 7/0/3  p 0.2324  Holm 0.6973
+-- ALL 5 partitions: AURA-Fisher Mondrian auraK vs pooled (two-sided) (two-sided)
+   TON-IoT     diff +0.2152  W/T/L 9/0/1  p 0.0039  Holm 0.0156
+   Edge-IIoT   diff +0.0001  W/T/L 7/0/3  p 0.6250  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0034  W/T/L 5/0/5  p 0.3750  Holm 1.0000
+-- ALL 5 partitions: LUNAR Mondrian ownK AB vs pooled AB (two-sided) (two-sided)
+   TON-IoT     diff +0.3568  W/T/L 10/0/0  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0001  W/T/L 5/0/5  p 0.8457  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0272  W/T/L 10/0/0  p 0.0020  Holm 0.0078
+partition-level wins AURA-Fisher C pooled B - LUNAR C pooled AB:
+   TON-IoT     +0.137 +0.084 +0.024 +0.003 +0.167 wins 5/5
+   Edge-IIoT   -0.001 +0.001 -0.001 +0.001 -0.000 wins 2/5
+   CICIoT2023  -0.025 +0.006 +0.001 -0.004 -0.014 wins 2/5
+   CICIDS2017  +0.019 +0.025 +0.020 -0.000 +0.019 wins 4/5
+AURA K-means categories per dataset (mean n_cat_auraK, n_cat_ownK): {'n_cat_auraK': {'CICIDS2017': 10.6, 'CICIoT2023': 1.0, 'Edge-IIoT': 3.5, 'TON-IoT': 3.8}, 'n_cat_ownK': {'CICIDS2017': 10.6, 'CICIoT2023': 1.0, 'Edge-IIoT': 3.2, 'TON-IoT': 4.0}}
+====================================================================================================
+11. Default = learned Fisher with smoothed p-values (V3_smooth), fixed partition split 42, 10 seeds
+S macro_f1                          0.962+-0.001  1.000+-0.000  0.897+-0.003  0.851+-0.018  mean 0.928
+S roc_auc                           0.966         0.999         0.992         0.913         mean 0.968
+S pr_auc                            0.979         1.000         1.000         0.811         mean 0.947
+S recall                            0.999         1.000         0.991         0.662         mean 0.913
+S benign_fpr                        0.108         0.001         0.074         0.022         mean 0.051
+S oracle_macro_f1                   0.962         1.000         0.900         0.851         mean 0.928
+V3_smooth_C10 macro_f1              0.920         0.969         0.892         0.801         mean 0.896
+V3_smooth_C10 recall                0.952         1.000         0.992         0.766         mean 0.928
+V3_smooth_C10 benign_fpr            0.094         0.100         0.128         0.100         mean 0.106
+V3_smooth_C05 macro_f1              0.711+-0.059  0.984+-0.002  0.880+-0.047  0.837+-0.017  mean 0.853
+V3_smooth_C05 recall                0.663         1.000         0.987         0.714         mean 0.841
+V3_smooth_C05 benign_fpr            0.044         0.052         0.068         0.050         mean 0.054
+V3_smooth_C01 macro_f1              0.360         0.997         0.449         0.841         mean 0.662
+V3_smooth_C01 recall                0.183         1.000         0.610         0.597         mean 0.598
+V3_smooth_C01 benign_fpr            0.009         0.009         0.009         0.010         mean 0.009
+per-seed FPR range at 0.05 (Fisher default):
+   TON-IoT     0.038-0.052
+   Edge-IIoT   0.044-0.064
+   CICIoT2023  0.024-0.132
+   CICIDS2017  0.050-0.051
+per-seed FPR range at 0.10 / 0.01 CICIoT2023: 0.128 / 0.009
+-- FISHER AURA-C vs LUNAR ref B (greater)
+   TON-IoT     diff +0.1019  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0005  W/T/L 5/0/5  p 0.6523  Holm 0.6523
+   CICIoT2023  diff +0.0126  W/T/L 7/0/3  p 0.2158  Holm 0.4316
+   CICIDS2017  diff +0.0171  W/T/L 8/0/2  p 0.0068  Holm 0.0205
+-- FISHER AURA-C vs LUNAR ref AB (greater)
+   TON-IoT     diff +0.1029  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0005  W/T/L 4/0/6  p 0.7539  Holm 1.0000
+   CICIoT2023  diff -0.0175  W/T/L 2/0/8  p 0.9678  Holm 1.0000
+   CICIDS2017  diff +0.0172  W/T/L 8/0/2  p 0.0068  Holm 0.0205
+-- FISHER AURA-C vs KNN ref B (greater)
+   TON-IoT     diff +0.0315  W/T/L 5/0/5  p 0.1377  Holm 0.2754
+   Edge-IIoT   diff +0.0000  W/T/L 4/0/6  p 0.6875  Holm 0.6875
+   CICIoT2023  diff +0.3421  W/T/L 10/0/0  p 0.0010  Holm 0.0029
+   CICIDS2017  diff +nan  W/T/L 0/0/0  p nan  Holm nan
+-- FISHER AURA-C vs KNN ref AB (greater)
+   TON-IoT     diff +0.0334  W/T/L 6/0/4  p 0.0967  Holm 0.1934
+   Edge-IIoT   diff +0.0002  W/T/L 7/0/3  p 0.2158  Holm 0.2158
+   CICIoT2023  diff +0.1219  W/T/L 9/0/1  p 0.0098  Holm 0.0293
+   CICIDS2017  diff +nan  W/T/L 0/0/0  p nan  Holm nan
+-- FISHER AURA-C vs AE ref B (greater)
+   TON-IoT     diff +0.4288  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0004  W/T/L 6/0/4  p 0.3125  Holm 0.3125
+   CICIoT2023  diff +0.2393  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0446  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- FISHER AURA-C vs AE ref AB (greater)
+   TON-IoT     diff +0.4312  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0006  W/T/L 4/0/6  p 0.7842  Holm 0.7842
+   CICIoT2023  diff +0.0804  W/T/L 9/0/1  p 0.0020  Holm 0.0039
+   CICIDS2017  diff +0.0446  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- FISHER AURA-C vs IFOREST ref B (greater)
+   TON-IoT     diff +0.3246  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.8217  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.6191  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.1250  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- FISHER AURA-C vs IFOREST ref AB (greater)
+   TON-IoT     diff +0.3219  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.8208  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.5609  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.1250  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- FISHER AURA-C vs ECOD_JOINT ref B (greater)
+   TON-IoT     diff +0.0368  W/T/L 5/0/5  p 0.1162  Holm 0.1162
+   Edge-IIoT   diff +0.6841  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0570  W/T/L 9/0/1  p 0.0029  Holm 0.0059
+   CICIDS2017  diff +0.1656  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- FISHER AURA-C vs ECOD_JOINT ref AB (greater)
+   TON-IoT     diff +0.0369  W/T/L 5/0/5  p 0.1162  Holm 0.1162
+   Edge-IIoT   diff +0.6828  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0501  W/T/L 9/0/1  p 0.0420  Holm 0.0840
+   CICIDS2017  diff +0.1654  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- LUNAR ref AB better than FISHER AURA-C (greater)
+   TON-IoT     diff -0.1029  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   Edge-IIoT   diff +0.0005  W/T/L 6/0/4  p 0.2783  Holm 0.8350
+   CICIoT2023  diff +0.0175  W/T/L 8/0/2  p 0.0420  Holm 0.1680
+   CICIDS2017  diff -0.0172  W/T/L 2/0/8  p 0.9951  Holm 1.0000
+-- FISHER AURA-S vs LUNAR S (greater)
+   TON-IoT     diff +0.0027  W/T/L 8/0/2  p 0.0068  Holm 0.0273
+   Edge-IIoT   diff -0.0003  W/T/L 1/0/9  p 0.9980  Holm 1.0000
+   CICIoT2023  diff -0.0013  W/T/L 4/0/6  p 0.8389  Holm 1.0000
+   CICIDS2017  diff +0.0108  W/T/L 8/0/2  p 0.0420  Holm 0.1260
+-- FISHER AURA-S vs LUNAR S (two-sided) (two-sided)
+   TON-IoT     diff +0.0027  W/T/L 8/0/2  p 0.0137  Holm 0.0410
+   Edge-IIoT   diff -0.0003  W/T/L 1/0/9  p 0.0059  Holm 0.0234
+   CICIoT2023  diff -0.0013  W/T/L 4/0/6  p 0.3750  Holm 0.3750
+   CICIDS2017  diff +0.0108  W/T/L 8/0/2  p 0.0840  Holm 0.1680
+-- FISHER AURA-S vs LUNAR S roc (greater)
+   TON-IoT     diff +0.0040  W/T/L 8/0/2  p 0.0186  Holm 0.0557
+   Edge-IIoT   diff -0.0004  W/T/L 1/0/9  p 0.9980  Holm 0.9980
+   CICIoT2023  diff -0.0000  W/T/L 5/0/5  p 0.3477  Holm 0.6953
+   CICIDS2017  diff +0.0127  W/T/L 9/0/1  p 0.0020  Holm 0.0078
+-- FISHER AURA-S vs LUNAR S pr (two-sided)
+   TON-IoT     diff -0.0029  W/T/L 3/0/7  p 0.0840  Holm 0.2520
+   Edge-IIoT   diff +0.0000  W/T/L 7/0/3  p 0.3750  Holm 0.7500
+   CICIoT2023  diff -0.0000  W/T/L 5/0/5  p 0.7695  Holm 0.7695
+   CICIDS2017  diff +0.0152  W/T/L 8/0/2  p 0.0488  Holm 0.1953
+-- FISHER S vs C05 (cost) (greater)
+   TON-IoT     diff +0.2511  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0153  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIoT2023  diff +0.0172  W/T/L 6/0/4  p 0.1875  Holm 0.1875
+   CICIDS2017  diff +0.0144  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- FISHER Mondrian latent vs pooled (two-sided) (two-sided)
+   TON-IoT     diff +0.2307  W/T/L 10/0/0  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff +0.0008  W/T/L 7/0/3  p 0.2324  Holm 0.6973
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0015  W/T/L 5/0/5  p 0.6953  Holm 1.0000
+fusion rules vs FISHER default (one-sided default better):
+[C05]
+default Fisher                      0.711         0.984         0.880         0.837         mean 0.853
+learned Stouffer                    0.741         0.984         0.891         0.839         mean 0.864
+learned Fisher previous             0.709         0.984         0.873         0.837         mean 0.851
+learned Cauchy                      0.691         0.984         0.864         0.835         mean 0.843
+weighted min                        0.693         0.984         0.853         0.832         mean 0.841
+min four                            0.621         0.984         0.793         0.820         mean 0.805
+min dx                              0.671         0.984         0.868         0.831         mean 0.839
+equal Stouffer                      0.590         0.984         0.634         0.810         mean 0.755
+equal Fisher                        0.624         0.984         0.744         0.811         mean 0.791
+equal Cauchy                        0.668         0.984         0.841         0.818         mean 0.828
+w/o r (Fisher)                      0.707         0.984         0.880         0.837         mean 0.852
+best single                         0.665         0.984         0.814         0.835         mean 0.824
+[S]
+default Fisher                      0.962         1.000         0.897         0.851         mean 0.928
+learned Stouffer                    0.965         1.000         0.897         0.855         mean 0.929
+learned Fisher previous             0.962         1.000         0.898         0.855         mean 0.929
+learned Cauchy                      0.963         1.000         0.898         0.845         mean 0.926
+weighted min                        0.962         1.000         0.897         0.840         mean 0.924
+min four                            0.908         0.999         0.891         0.831         mean 0.907
+min dx                              0.962         1.000         0.896         0.844         mean 0.925
+equal Stouffer                      0.925         1.000         0.880         0.826         mean 0.908
+equal Fisher                        0.928         1.000         0.885         0.827         mean 0.910
+equal Cauchy                        0.930         1.000         0.888         0.830         mean 0.912
+w/o r (Fisher)                      0.962         1.000         0.897         0.851         mean 0.928
+best single                         0.962         0.999         0.897         0.845         mean 0.926
+-- Fisher default vs learned Stouffer (greater)
+   TON-IoT     diff -0.0298  W/T/L 1/2/7  p 0.9883  Holm 1.0000
+   Edge-IIoT   diff -0.0001  W/T/L 2/2/6  p 0.6797  Holm 1.0000
+   CICIoT2023  diff -0.0107  W/T/L 5/0/5  p 0.5771  Holm 1.0000
+   CICIDS2017  diff -0.0022  W/T/L 3/0/7  p 0.9678  Holm 1.0000
+-- learned Stouffer vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff +0.0298  W/T/L 7/2/1  p 0.0391  Holm 0.1562
+   Edge-IIoT   diff +0.0001  W/T/L 6/2/2  p 0.7422  Holm 1.0000
+   CICIoT2023  diff +0.0107  W/T/L 5/0/5  p 0.9219  Holm 1.0000
+   CICIDS2017  diff +0.0022  W/T/L 7/0/3  p 0.0840  Holm 0.2520
+-- Fisher default vs learned Fisher previous (greater)
+   TON-IoT     diff +0.0020  W/T/L 6/0/4  p 0.1162  Holm 0.4648
+   Edge-IIoT   diff +0.0003  W/T/L 5/0/5  p 0.4609  Holm 0.5566
+   CICIoT2023  diff +0.0066  W/T/L 5/0/5  p 0.1377  Holm 0.4648
+   CICIDS2017  diff +0.0003  W/T/L 5/0/5  p 0.2783  Holm 0.5566
+-- learned Fisher previous vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0020  W/T/L 4/0/6  p 0.2324  Holm 0.9297
+   Edge-IIoT   diff -0.0003  W/T/L 5/0/5  p 0.9219  Holm 1.0000
+   CICIoT2023  diff -0.0066  W/T/L 5/0/5  p 0.2754  Holm 0.9297
+   CICIDS2017  diff -0.0003  W/T/L 5/0/5  p 0.5566  Holm 1.0000
+-- Fisher default vs learned Cauchy (greater)
+   TON-IoT     diff +0.0203  W/T/L 5/1/4  p 0.1016  Holm 0.3047
+   Edge-IIoT   diff +0.0000  W/T/L 5/2/3  p 0.4219  Holm 0.6953
+   CICIoT2023  diff +0.0161  W/T/L 5/0/5  p 0.3477  Holm 0.6953
+   CICIDS2017  diff +0.0025  W/T/L 9/0/1  p 0.0029  Holm 0.0117
+-- learned Cauchy vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0203  W/T/L 4/1/5  p 0.2031  Holm 0.6094
+   Edge-IIoT   diff -0.0000  W/T/L 3/2/5  p 0.8438  Holm 1.0000
+   CICIoT2023  diff -0.0161  W/T/L 5/0/5  p 0.6953  Holm 1.0000
+   CICIDS2017  diff -0.0025  W/T/L 1/0/9  p 0.0059  Holm 0.0234
+-- Fisher default vs weighted min (greater)
+   TON-IoT     diff +0.0178  W/T/L 4/1/5  p 0.4551  Holm 0.7695
+   Edge-IIoT   diff +0.0001  W/T/L 6/0/4  p 0.3848  Holm 0.7695
+   CICIoT2023  diff +0.0265  W/T/L 7/0/3  p 0.0654  Holm 0.1963
+   CICIDS2017  diff +0.0055  W/T/L 8/0/2  p 0.0098  Holm 0.0391
+-- weighted min vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0178  W/T/L 5/1/4  p 0.9102  Holm 1.0000
+   Edge-IIoT   diff -0.0001  W/T/L 4/0/6  p 0.7695  Holm 1.0000
+   CICIoT2023  diff -0.0265  W/T/L 3/0/7  p 0.1309  Holm 0.3926
+   CICIDS2017  diff -0.0055  W/T/L 2/0/8  p 0.0195  Holm 0.0781
+-- Fisher default vs min four (greater)
+   TON-IoT     diff +0.0899  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0003  W/T/L 5/0/5  p 0.2783  Holm 0.2783
+   CICIoT2023  diff +0.0871  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0167  W/T/L 9/0/1  p 0.0020  Holm 0.0039
+-- min four vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0899  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0003  W/T/L 5/0/5  p 0.5566  Holm 0.5566
+   CICIoT2023  diff -0.0871  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIDS2017  diff -0.0167  W/T/L 1/0/9  p 0.0039  Holm 0.0078
+-- Fisher default vs min dx (greater)
+   TON-IoT     diff +0.0395  W/T/L 5/0/5  p 0.1162  Holm 0.3486
+   Edge-IIoT   diff +0.0000  W/T/L 5/0/5  p 0.3848  Holm 0.7695
+   CICIoT2023  diff +0.0114  W/T/L 4/0/6  p 0.5771  Holm 0.7695
+   CICIDS2017  diff +0.0062  W/T/L 8/0/2  p 0.0186  Holm 0.0742
+-- min dx vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0395  W/T/L 5/0/5  p 0.2324  Holm 0.6973
+   Edge-IIoT   diff -0.0000  W/T/L 5/0/5  p 0.7695  Holm 1.0000
+   CICIoT2023  diff -0.0114  W/T/L 6/0/4  p 0.9219  Holm 1.0000
+   CICIDS2017  diff -0.0062  W/T/L 2/0/8  p 0.0371  Holm 0.1484
+-- Fisher default vs equal Stouffer (greater)
+   TON-IoT     diff +0.1205  W/T/L 7/0/3  p 0.0322  Holm 0.0645
+   Edge-IIoT   diff -0.0002  W/T/L 5/0/5  p 0.5771  Holm 0.5771
+   CICIoT2023  diff +0.2460  W/T/L 9/0/1  p 0.0049  Holm 0.0146
+   CICIDS2017  diff +0.0274  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- equal Stouffer vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.1205  W/T/L 3/0/7  p 0.0645  Holm 0.1289
+   Edge-IIoT   diff +0.0002  W/T/L 5/0/5  p 0.9219  Holm 0.9219
+   CICIoT2023  diff -0.2460  W/T/L 1/0/9  p 0.0098  Holm 0.0293
+   CICIDS2017  diff -0.0274  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+-- Fisher default vs equal Fisher (greater)
+   TON-IoT     diff +0.0870  W/T/L 9/0/1  p 0.0137  Holm 0.0273
+   Edge-IIoT   diff +0.0000  W/T/L 5/0/5  p 0.5000  Holm 0.5000
+   CICIoT2023  diff +0.1363  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   CICIDS2017  diff +0.0258  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- equal Fisher vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0870  W/T/L 1/0/9  p 0.0273  Holm 0.0547
+   Edge-IIoT   diff -0.0000  W/T/L 5/0/5  p 1.0000  Holm 1.0000
+   CICIoT2023  diff -0.1363  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   CICIDS2017  diff -0.0258  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+-- Fisher default vs equal Cauchy (greater)
+   TON-IoT     diff +0.0431  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff +0.0000  W/T/L 5/0/5  p 0.5391  Holm 0.5391
+   CICIoT2023  diff +0.0390  W/T/L 9/0/1  p 0.0029  Holm 0.0059
+   CICIDS2017  diff +0.0190  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+-- equal Cauchy vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0431  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+   Edge-IIoT   diff -0.0000  W/T/L 5/0/5  p 1.0000  Holm 1.0000
+   CICIoT2023  diff -0.0390  W/T/L 1/0/9  p 0.0059  Holm 0.0117
+   CICIDS2017  diff -0.0190  W/T/L 0/0/10  p 0.0020  Holm 0.0078
+-- Fisher default vs w/o r (Fisher) (greater)
+   TON-IoT     diff +0.0042  W/T/L 1/9/0  p 0.5000  Holm 1.0000
+   Edge-IIoT   diff +0.0002  W/T/L 3/4/3  p 0.5781  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+-- w/o r (Fisher) vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0042  W/T/L 0/9/1  p 1.0000  Holm 1.0000
+   Edge-IIoT   diff -0.0002  W/T/L 3/4/3  p 1.0000  Holm 1.0000
+   CICIoT2023  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+   CICIDS2017  diff +0.0000  W/T/L 0/10/0  p 1.0000  Holm 1.0000
+-- Fisher default vs best single (greater)
+   TON-IoT     diff +0.0461  W/T/L 7/1/2  p 0.0137  Holm 0.0547
+   Edge-IIoT   diff -0.0002  W/T/L 5/1/4  p 0.6328  Holm 0.6328
+   CICIoT2023  diff +0.0661  W/T/L 7/0/3  p 0.0137  Holm 0.0547
+   CICIDS2017  diff +0.0023  W/T/L 7/0/3  p 0.1377  Holm 0.2754
+-- best single vs Fisher default (two-sided) (two-sided)
+   TON-IoT     diff -0.0461  W/T/L 2/1/7  p 0.0273  Holm 0.1094
+   Edge-IIoT   diff +0.0002  W/T/L 4/1/5  p 0.8203  Holm 0.8203
+   CICIoT2023  diff -0.0661  W/T/L 3/0/7  p 0.0273  Holm 0.1094
+   CICIDS2017  diff -0.0023  W/T/L 3/0/7  p 0.2754  Holm 0.5508
+weights / selections of Fisher default:
+   TON-IoT     0.02/0.11/0.54/0.33  w_r==0 9/10 latent {'knn': 9, 'lunar': 1} raw {'knn_raw': 9, 'lunar_raw': 1} K 2-12 mode 2
+   Edge-IIoT   0.27/0.00/0.70/0.03  w_r==0 4/10 latent {'hybrid_gmm_lof': 6, 'hybrid_gmm_knn': 4} raw {'knn_raw': 10} K 2-12 mode 12
+   CICIoT2023  0.00/0.02/0.27/0.71  w_r==0 10/10 latent {'hybrid_gmm_lof': 6, 'lof': 4} raw {'lunar_raw': 10} K 2-12 mode 2
+   CICIDS2017  0.00/0.04/0.60/0.36  w_r==0 10/10 latent {'hybrid_gmm_lof': 8, 'lunar': 2} raw {'lunar_raw': 10} K 6-12 mode 12
+AURA-U Fisher:
+U S                                 0.959         1.000         0.895         0.830         mean 0.921
+U C05                               0.670         0.984         0.790         0.809         mean 0.813
+U C05 fpr                           0.043         0.053         0.063         0.050         mean 0.052
+-- Fisher vs U Fisher C05 (two-sided) (two-sided)
+   TON-IoT     diff +0.0411  W/T/L 6/0/4  p 0.1602  Holm 0.4805
+   Edge-IIoT   diff +0.0002  W/T/L 6/0/4  p 0.7695  Holm 0.7695
+   CICIoT2023  diff +0.0894  W/T/L 7/0/3  p 0.1602  Holm 0.4805
+   CICIDS2017  diff +0.0283  W/T/L 9/0/1  p 0.0039  Holm 0.0156
+-- Fisher vs U Fisher S (two-sided) (two-sided)
+   TON-IoT     diff +0.0027  W/T/L 8/0/2  p 0.0195  Holm 0.0586
+   Edge-IIoT   diff -0.0001  W/T/L 2/1/7  p 0.0273  Holm 0.0586
+   CICIoT2023  diff +0.0020  W/T/L 6/0/4  p 0.4316  Holm 0.4316
+   CICIDS2017  diff +0.0218  W/T/L 9/0/1  p 0.0137  Holm 0.0547
+-- U Fisher C05 vs LUNAR AB (greater)
+   TON-IoT     diff +0.0619  W/T/L 10/0/0  p 0.0010  Holm 0.0039
+   Edge-IIoT   diff -0.0007  W/T/L 4/0/6  p 0.8125  Holm 1.0000
+   CICIoT2023  diff -0.1069  W/T/L 1/0/9  p 0.9932  Holm 1.0000
+   CICIDS2017  diff -0.0111  W/T/L 0/0/10  p 1.0000  Holm 1.0000
+   TON-IoT     same_selection 1.0/10
+   Edge-IIoT   same_selection 0.0/10
+   CICIoT2023  same_selection 0.0/10
+   CICIDS2017  same_selection 0.0/10
+CICIoT2023 zero-alarm / unique pT for Fisher default C01: 0
+Temporal, Fisher versions:
+   thursday V3_smooth_S            F1 0.465 rec 0.043 roc 0.654 fpr 0.131 orc 0.503
+   thursday V3_smooth_C05          F1 0.486 rec 0.026 roc 0.654 fpr 0.056 orc 0.503 maxdev 0.308
+   thursday V3_mondrian_C05        F1 0.480 rec 0.016 roc 0.654 fpr 0.074 orc 0.503 maxdev 0.205
+   thursday V3_aci_phi01_C05       F1 0.489 rec 0.031 roc 0.654 fpr 0.049 orc 0.503 n_aud 11680 fb 8737
+   thursday V3_aci_phi05_C05       F1 0.489 rec 0.034 roc 0.654 fpr 0.050 orc 0.503 n_aud 58083 fb 43465
+   friday   V3_smooth_S            F1 0.689 rec 0.519 roc 0.845 fpr 0.132 orc 0.823
+   friday   V3_smooth_C05          F1 0.599 rec 0.326 roc 0.845 fpr 0.104 orc 0.823 maxdev 0.523
+   friday   V3_recal_C05           F1 0.621 rec 0.388 roc 0.843 fpr 0.135 orc 0.823
+   friday   V3_mondrian_C05        F1 0.563 rec 0.280 roc 0.845 fpr 0.110 orc 0.823 maxdev 0.333
+   friday   V3_aci_phi01_C05       F1 0.462 rec 0.112 roc 0.845 fpr 0.052 orc 0.823 n_aud 11680 fb 8737
+   friday   V3_aci_phi05_C05       F1 0.461 rec 0.109 roc 0.845 fpr 0.051 orc 0.823 n_aud 58083 fb 43465
+Average ranks with Fisher default rows (baselines = release values in Table main):
+          TON-IoT  Edge-IIoT  CICIoT2023  CICIDS2017   mean  worst  avg_rank
+AURA-S      0.962      1.000       0.897       0.851  0.928  0.851     1.625
+LUNAR       0.958      1.000       0.899       0.840  0.924  0.840     1.875
+AE          0.711      1.000       0.874       0.827  0.853  0.711     4.000
+AURA-C      0.711      0.984       0.880       0.837  0.853  0.711     4.125
+DAGMM       0.733      1.000       0.750       0.751  0.808  0.733     5.625
+IForest     0.766      0.750       0.835       0.750  0.775  0.750     6.250
+DeepSVDD    0.673      0.963       0.772       0.795  0.801  0.673     6.750
+DIF         0.709      0.716       0.494       0.768  0.672  0.494     8.000
+HS-Trees    0.619      0.864       0.829       0.741  0.763  0.619     8.250
+ECOD        0.660      0.575       0.836       0.695  0.691  0.575     8.500

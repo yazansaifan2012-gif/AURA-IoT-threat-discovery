@@ -1,0 +1,11 @@
+{
+ "bundle": "v6-part2-1.0",
+ "quick": false,
+ "quick_rows": null,
+ "latent_dim": 16,
+ "epochs": 60,
+ "batch_size": 256,
+ "ae_contamination": 0.0,
+ "fix_gmm_components": null,
+ "split_seed": 42
+}

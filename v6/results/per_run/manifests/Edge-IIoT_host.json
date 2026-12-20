@@ -1,0 +1,62 @@
+{
+ "dataset": "Edge-IIoT",
+ "split": "host",
+ "holdout": null,
+ "report": {
+  "split": "host",
+  "seed": 42,
+  "n_hosts": 19090,
+  "trials": 2000,
+  "hosts_per_split": [
+   5338,
+   692,
+   13060
+  ],
+  "rows_per_split": [
+   77894,
+   56369,
+   23537
+  ],
+  "row_share": [
+   0.4936,
+   0.3572,
+   0.1492
+  ],
+  "attacks_per_split": [
+   67769,
+   52179,
+   13551
+  ],
+  "benign_per_split": [
+   10125,
+   4190,
+   9986
+  ],
+  "largest_host_share": 0.4597,
+  "constraints_met": true,
+  "dst_hosts_shared_train_test": 3,
+  "src_hosts_also_dst_in_other_split": 30,
+  "fit_scope": "train",
+  "n_features": 45,
+  "n_pool": 157800,
+  "n_heldout": 0,
+  "holdout_prefixes": [],
+  "n_train_benign": 10125,
+  "n_train_attack": 67769,
+  "n_val": 56369,
+  "n_test": 23537,
+  "n_train_benign_used": 10125,
+  "n_val_used": 56369,
+  "n_test_used": 23537
+ },
+ "sample_manifest": null,
+ "n_features": 45,
+ "categorical": [
+  "dns.qry.name.len",
+  "http.request.method",
+  "http.request.version",
+  "mqtt.conack.flags",
+  "mqtt.protoname",
+  "mqtt.topic"
+ ]
+}

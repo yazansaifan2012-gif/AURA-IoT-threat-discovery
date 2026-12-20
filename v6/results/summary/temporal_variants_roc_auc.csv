@@ -1,0 +1,9 @@
+variant,thursday,friday
+V3_smooth_stouffer_S,0.6506,0.8445
+REL_V2_conf_C05,0.6542,0.845
+REL_V2_conf_C05_recal_unlabelled,,0.8435
+V3_smooth_stouffer_C05,0.6506,0.8445
+V3_recal_stouffer_C05,,0.8424
+V3_mondrian_stouffer_C05,0.6506,0.8445
+V3_aci_phi01_stouffer_C05,0.6506,0.8445
+V3_aci_phi05_stouffer_C05,0.6506,0.8445

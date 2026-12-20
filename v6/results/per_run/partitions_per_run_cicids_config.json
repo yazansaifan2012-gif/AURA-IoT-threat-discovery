@@ -1,0 +1,30 @@
+{
+ "bundle": "v6-part2-1.0",
+ "quick": false,
+ "quick_rows": null,
+ "latent_dim": 16,
+ "epochs": 60,
+ "batch_size": 256,
+ "k_clusters": null,
+ "ae_contamination": 0.0,
+ "no_ablation": false,
+ "deep_epochs": 60,
+ "max_train_lunar": 200000,
+ "max_train_deep": null,
+ "dif_n_ensemble": 50,
+ "dif_n_estimators": 6,
+ "ecod_contamination": 0.1,
+ "dagmm_epochs": 200,
+ "dagmm_batch_size": 1024,
+ "lunar_k_grid": [
+  5,
+  10,
+  20,
+  50
+ ],
+ "iforest_trees_grid": [
+  100,
+  200,
+  300
+ ]
+}

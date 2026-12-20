@@ -1,0 +1,53 @@
+{
+ "dataset": "NF-BoT-IoT-v2",
+ "root": "/home/202510971/Yazan/AURA/data/NF-v2",
+ "files": [
+  {
+   "path": "/home/202510971/Yazan/AURA/data/NF-v2/NF-BoT-IoT-v2.csv",
+   "bytes": 6047295296,
+   "mtime": "2026-12-05 13:56:34"
+  }
+ ],
+ "n_total": 37763497,
+ "family_totals": {
+  "Benign": 135037,
+  "DDoS": 18331847,
+  "DoS": 16673183,
+  "Reconnaissance": 2620999,
+  "Theft": 2431
+ },
+ "quota": {
+  "Benign": 135037,
+  "DDoS": 79894,
+  "DoS": 72711,
+  "Reconnaissance": 11850,
+  "Theft": 508
+ },
+ "family_kept": {
+  "Benign": 135037,
+  "DDoS": 79894,
+  "DoS": 72711,
+  "Reconnaissance": 11850,
+  "Theft": 508
+ },
+ "n_kept": 300000,
+ "rule": {
+  "n_rows": 300000,
+  "benign_cap": 150000,
+  "min_per_family": 500,
+  "seed": 0,
+  "description": "benign = min(total, cap); attacks: floor min(n_f, min_per_family), rest proportional (largest remainder); uniform random occurrences per family (numpy default_rng(seed)); two passes, file order sorted"
+ },
+ "dropped_identifier_columns": [
+  "IPV4_SRC_ADDR",
+  "IPV4_DST_ADDR",
+  "L4_SRC_PORT",
+  "L4_DST_PORT",
+  "DNS_QUERY_ID",
+  "Attack",
+  "Label"
+ ],
+ "keep_dst_port": false,
+ "seconds": 148.3,
+ "created": "2026-12-19 13:30:22"
+}

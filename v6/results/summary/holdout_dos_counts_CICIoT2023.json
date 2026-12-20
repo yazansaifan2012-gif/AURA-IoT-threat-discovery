@@ -1,0 +1,40 @@
+{
+  "dataset": "CICIoT2023",
+  "family_column": "label",
+  "old_holdout": [
+    "ddos"
+  ],
+  "counted_prefixes": [
+    "dos"
+  ],
+  "n_rows": 79935,
+  "n_heldout_old": 58361,
+  "held_out_families_old": {
+    "DDoS-ICMP_Flood": 12362,
+    "DDoS-UDP_Flood": 9390,
+    "DDoS-TCP_Flood": 7782,
+    "DDoS-PSHACK_Flood": 7068,
+    "DDoS-SYN_Flood": 6874,
+    "DDoS-RSTFINFlood": 6811,
+    "DDoS-SynonymousIP_Flood": 6233,
+    "DDoS-ICMP_Fragmentation": 765,
+    "DDoS-UDP_Fragmentation": 494,
+    "DDoS-ACK_Fragmentation": 492,
+    "DDoS-HTTP_Flood": 53,
+    "DDoS-SlowLoris": 37
+  },
+  "counted_families_in_pool": {
+    "DoS-UDP_Flood": 5696,
+    "DoS-TCP_Flood": 4535,
+    "DoS-SYN_Flood": 3470,
+    "DoS-HTTP_Flood": 125
+  },
+  "n_counted_train": 8306,
+  "n_counted_val": 2781,
+  "n_counted_test": 2739,
+  "n_val": 4315,
+  "n_val_attacks": 3943,
+  "share_of_val_attacks": 0.705300532589399,
+  "note": "Counted rows are attacks, so none enters the autoencoder training set (ae_contamination=0); every counted validation row lies in V_sel (V_cal holds benign rows only) and therefore takes part in detector selection, fusion weights and the AURA-S threshold.",
+  "quick": false
+}

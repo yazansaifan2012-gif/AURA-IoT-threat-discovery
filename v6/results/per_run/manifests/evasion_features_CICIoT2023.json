@@ -1,0 +1,22 @@
+{
+ "dataset": "CICIoT2023",
+ "attacker": [
+  "flow_duration",
+  "header_length",
+  "rate",
+  "srate",
+  "tot sum",
+  "min",
+  "max",
+  "avg",
+  "std",
+  "tot size",
+  "iat",
+  "magnitue",
+  "radius",
+  "covariance",
+  "variance"
+ ],
+ "n_all_numeric": 46,
+ "categorical": []
+}

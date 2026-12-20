@@ -1,0 +1,17 @@
+rule,alpha,day,bucket,n_benign,alarms_benign,expected_benign_alarms,alarms
+AURA_C,0.01,friday,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,97718.0,12535.8,977.18,49218.6
+AURA_C,0.01,friday,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,127537.0,430.4,1275.37,524.2
+AURA_C,0.01,friday,Friday-WorkingHours-Morning.pcap_ISCX.csv,189067.0,506.8,1890.67,541.8
+AURA_C,0.01,thursday,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288566.0,738.4,2885.66,747.2
+AURA_C,0.01,thursday,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,168186.0,448.8,1681.86,448.8
+AURA_C,0.05,friday,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,97718.0,30165.8,4885.900000000001,113321.4
+AURA_C,0.05,friday,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,127537.0,5325.8,6376.85,16369.0
+AURA_C,0.05,friday,Friday-WorkingHours-Morning.pcap_ISCX.csv,189067.0,7986.2,9453.35,8068.4
+AURA_C,0.05,thursday,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288566.0,19321.6,14428.3,19348.6
+AURA_C,0.05,thursday,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,168186.0,6256.2,8409.300000000001,6286.2
+AURA_C_recal,0.01,friday,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,97718.0,31977.6,977.18,117129.4
+AURA_C_recal,0.01,friday,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,127537.0,6449.8,1275.37,19880.4
+AURA_C_recal,0.01,friday,Friday-WorkingHours-Morning.pcap_ISCX.csv,189067.0,9628.0,1890.67,9721.6
+AURA_C_recal,0.05,friday,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,97718.0,34857.0,4885.900000000001,122400.0
+AURA_C_recal,0.05,friday,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,127537.0,8480.6,6376.85,32814.0
+AURA_C_recal,0.05,friday,Friday-WorkingHours-Morning.pcap_ISCX.csv,189067.0,12507.6,9453.35,12607.6

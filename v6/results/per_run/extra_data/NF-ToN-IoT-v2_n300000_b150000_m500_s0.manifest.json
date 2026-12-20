@@ -1,0 +1,68 @@
+{
+ "dataset": "NF-ToN-IoT-v2",
+ "root": "/home/202510971/Yazan/AURA/data/NF-v2",
+ "files": [
+  {
+   "path": "/home/202510971/Yazan/AURA/data/NF-v2/NF-ToN-IoT-v2.csv",
+   "bytes": 2676491000,
+   "mtime": "2026-12-05 13:48:17"
+  }
+ ],
+ "n_total": 16940496,
+ "family_totals": {
+  "Benign": 6099469,
+  "backdoor": 16809,
+  "ddos": 2026234,
+  "dos": 712609,
+  "injection": 684465,
+  "mitm": 7723,
+  "password": 1153323,
+  "ransomware": 3425,
+  "scanning": 3781419,
+  "xss": 2455020
+ },
+ "quota": {
+  "Benign": 150000,
+  "scanning": 51266,
+  "password": 15979,
+  "injection": 9684,
+  "dos": 10061,
+  "xss": 33456,
+  "mitm": 597,
+  "ddos": 27699,
+  "ransomware": 539,
+  "backdoor": 719
+ },
+ "family_kept": {
+  "Benign": 150000,
+  "backdoor": 719,
+  "ddos": 27699,
+  "dos": 10061,
+  "injection": 9684,
+  "mitm": 597,
+  "password": 15979,
+  "ransomware": 539,
+  "scanning": 51266,
+  "xss": 33456
+ },
+ "n_kept": 300000,
+ "rule": {
+  "n_rows": 300000,
+  "benign_cap": 150000,
+  "min_per_family": 500,
+  "seed": 0,
+  "description": "benign = min(total, cap); attacks: floor min(n_f, min_per_family), rest proportional (largest remainder); uniform random occurrences per family (numpy default_rng(seed)); two passes, file order sorted"
+ },
+ "dropped_identifier_columns": [
+  "IPV4_SRC_ADDR",
+  "IPV4_DST_ADDR",
+  "L4_SRC_PORT",
+  "L4_DST_PORT",
+  "DNS_QUERY_ID",
+  "Attack",
+  "Label"
+ ],
+ "keep_dst_port": false,
+ "seconds": 61.2,
+ "created": "2026-12-19 11:32:18"
+}
